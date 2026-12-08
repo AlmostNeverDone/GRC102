@@ -2,89 +2,112 @@
 
 Coralbay Health 網路事件應變計畫
 
-Coralbay Health is a fictional Australian private health insurer created for this portfolio. This plan describes no real organisation.
-
-Coralbay Health 是為本作品集設計的虛構澳洲私人健康保險公司，本計畫不描述任何真實組織。
-
 <br/>
 
-## Document Control｜文件管控
+---------
 
-| Item<br/>項目 | Detail<br/>內容 |
+<h2 id="document-control">Document Control｜文件管控</h2>
+
+| Item (項目) | Detail (內容) |
 | --- | --- |
-| Version<br/>版本 | 1.0 |
-| Owner<br/>負責人 | CIO<br/>資訊長 |
-| Approved by<br/>核准人 | CEO<br/>執行長 |
-| Review cycle<br/>審查週期 | Every year, and after every P1 incident or exercise<br/>每年一次，以及每次 P1 事件或演練後 |
-| Classification<br/>機密等級 | Internal<br/>內部使用 |
-| Framework<br/>框架 | ISO/IEC 27035-1:2023, cross-referenced to NIST SP 800-61 Rev. 3 and NIST CSF 2.0<br/>ISO/IEC 27035-1:2023，並對照 NIST SP 800-61 Rev. 3 與 NIST CSF 2.0 |
+| Version <br/>版本 | 1.0 |
+| Owner <br/>負責人 | CIO <br/>資訊長 |
+| Approved by <br/>核准人 | CEO <br/>執行長 |
+| Review cycle <br/>審查週期 | Every year, and after every P1 incident or exercise <br/>每年一次，以及每次 P1 事件或演練後 |
+| Classification <br/>機密等級 | Internal <br/>內部使用 |
+| Framework <br/>框架 | [ISO/IEC 27035-1:2023](https://www.iso.org/standard/78973.html), cross-referenced to [NIST SP 800-61 Rev. 3](https://doi.org/10.6028/NIST.SP.800-61r3) and [NIST CSF 2.0](https://doi.org/10.6028/NIST.CSWP.29) <br/>ISO/IEC 27035-1:2023，並對照 NIST SP 800-61 Rev. 3 與 NIST CSF 2.0 |
 
 <br/>
 
-## Contents｜目錄
+---------
 
-1. [Purpose｜目的](#1-purpose目的)
-2. [Scope｜範圍](#2-scope範圍)
-3. [Objective｜目標](#3-objective目標)
-4. [Plan Structure｜計畫架構](#4-plan-structure計畫架構)
-5. [Severity Levels｜嚴重度分級](#5-severity-levels嚴重度分級)
-6. [Roles and Responsibilities｜角色與權責](#6-roles-and-responsibilities角色與權責)
-7. [Communications｜溝通](#7-communications溝通)
-8. [Plan and Prepare｜規劃與準備](#8-plan-and-prepare規劃與準備)
-9. [Detect and Report｜偵測與通報](#9-detect-and-report偵測與通報)
-10. [Assess and Decide｜評估與決策](#10-assess-and-decide評估與決策)
-11. [Contain｜圍堵](#11-contain圍堵)
-12. [Eradicate｜根除](#12-eradicate根除)
-13. [Recover｜復原](#13-recover復原)
-14. [Notify Regulators and Individuals｜通報主管機關與當事人](#14-notify-regulators-and-individuals通報主管機關與當事人)
-15. [Learn Lessons｜經驗學習](#15-learn-lessons經驗學習)
-16. [Testing and Maintenance｜測試與維護](#16-testing-and-maintenance測試與維護)
-17. [Basis of Response Times｜回應時間的依據](#17-basis-of-response-times回應時間的依據)
+<h2 id="contents">Contents｜目錄</h2>
+
+1. [Purpose｜目的](#s1)
+2. [Scope｜範圍](#s2)
+3. [Objective｜目標](#s3)
+4. [Plan Structure｜計畫架構](#s4)
+5. [Severity Levels｜嚴重度分級](#s5)
+6. [Roles and Responsibilities｜角色與權責](#s6)
+7. [Communications｜溝通](#s7)
+8. [Plan and Prepare｜規劃與準備](#s8)
+9. [Detect and Report｜偵測與通報](#s9)
+10. [Assess and Decide｜評估與決策](#s10)
+11. [Contain｜圍堵](#s11)
+12. [Eradicate｜根除](#s12)
+13. [Recover｜復原](#s13)
+14. [Notify Regulators and Individuals｜通報主管機關與當事人](#s14)
+15. [Learn Lessons｜經驗學習](#s15)
+16. [Testing and Maintenance｜測試與維護](#s16)
+17. [Basis of Response Times｜回應時間的依據](#s17)
+18. [Reference｜參考](#reference)
 
 <br/>
 
-## 1. Purpose｜目的
+---------
 
-This plan sets out how Coralbay limits harm to members and restores normal operations when an information security incident occurs, while meeting its obligations under APRA Prudential Standard CPS 234 and the Notifiable Data Breaches (NDB) scheme in the Privacy Act 1988.
+<h2 id="s1">1. Purpose｜目的</h2>
 
-本計畫說明 Coralbay 發生資訊安全事件時，如何降低對會員的傷害並恢復正常營運，同時履行 APRA 審慎標準 CPS 234 與《1988 年隱私法》資料外洩通報 (NDB) 制度的義務。
+This plan sets out how Coralbay limits harm to members and restores normal operations when an information security incident occurs, while meeting its obligations under APRA [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) and the [Notifiable Data Breaches (NDB) scheme](https://www.oaic.gov.au/privacy/notifiable-data-breaches) in the [Privacy Act 1988](https://www.legislation.gov.au/C2004A03712/latest/text).
 
-## 2. Scope｜範圍
+本計畫說明 Coralbay 發生資訊安全事件時，如何降低對會員的傷害並恢復正常營運，同時履行 APRA [審慎標準 CPS 234](https://www.apra.gov.au/standards/cps-234) 與[《1988 年隱私法》](https://www.legislation.gov.au/C2004A03712/latest/text)[資料外洩通報 (NDB) 制度](https://www.oaic.gov.au/privacy/notifiable-data-breaches)的義務。
+
+<br/>
+
+---------
+
+<h2 id="s2">2. Scope｜範圍</h2>
 
 The plan covers member, claims and former-customer data, and all systems operated by Coralbay, its third-party IT providers and its managed security provider. It applies to all staff and to providers acting on Coralbay's behalf.
 
 本計畫涵蓋會員、理賠與前客戶資料，以及由 Coralbay、其第三方 IT 服務商與委外資安服務商營運的所有系統，適用於全體員工及代表 Coralbay 執行工作的服務商。
 
-## 3. Objective｜目標
+<br/>
+
+---------
+
+<h2 id="s3">3. Objective｜目標</h2>
 
 The primary objective is to contain a P1 incident before data can be extracted at scale. Preventing every intrusion is not realistic; limiting how long an attacker keeps access is. Once data has been taken, the plan can reduce harm but cannot reverse the loss, so the response is designed to act before that point.
 
 首要目標是在資料遭大規模竊取之前完成 P1 事件的圍堵。阻止所有入侵並不實際，縮短攻擊者持有存取權的時間才是可行目標。資料一旦遭竊，計畫只能減輕傷害而無法挽回，因此應變設計必須在那之前發揮作用。
 
-## 4. Plan Structure｜計畫架構
+<br/>
 
-| ISO/IEC 27035-1 Phase<br/>ISO/IEC 27035-1 階段 | Plan Section<br/>計畫章節 | NIST CSF 2.0 Function<br/>NIST CSF 2.0 功能 |
+---------
+
+<h2 id="s4">4. Plan Structure｜計畫架構</h2>
+
+| ISO/IEC 27035-1 Phase (ISO/IEC 27035-1 階段) | Plan Section (計畫章節) | NIST CSF 2.0 Function (NIST CSF 2.0 功能) |
 | --- | --- | --- |
-| Plan and prepare<br/>規劃與準備 | 5-8 | Govern, Identify, Protect<br/>治理、識別、保護 |
-| Detect and report<br/>偵測與通報 | 9 | Detect<br/>偵測 |
-| Assess and decide<br/>評估與決策 | 10 | Detect, Respond<br/>偵測、回應 |
-| Respond<br/>回應 | 11-14 | Respond, Recover<br/>回應、復原 |
-| Learn lessons<br/>經驗學習 | 15-16 | Identify (Improvement)<br/>識別 (改善) |
+| Plan and prepare <br/>規劃與準備 | 5-8 | Govern, Identify, Protect <br/>治理、識別、保護 |
+| Detect and report <br/>偵測與通報 | 9 | Detect <br/>偵測 |
+| Assess and decide <br/>評估與決策 | 10 | Detect, Respond <br/>偵測、回應 |
+| Respond <br/>回應 | 11-14 | Respond, Recover <br/>回應、復原 |
+| Learn lessons <br/>經驗學習 | 15-16 | Identify (Improvement) <br/>識別 (改善) |
 
-## 5. Severity Levels｜嚴重度分級
+<br/>
 
-| Level<br/>等級 | Definition<br/>定義 | Triage<br/>分級時限 | Containment<br/>圍堵時限 | Escalation<br/>升級對象 |
+---------
+
+<h2 id="s5">5. Severity Levels｜嚴重度分級</h2>
+
+| Level (等級) | Definition (定義) | Triage (分級時限) | Containment (圍堵時限) | Escalation (升級對象) |
 | --- | --- | --- | --- | --- |
-| P1 Critical<br/>P1 重大 | Confirmed or likely compromise of privileged access to systems holding member data; active data extraction; extortion<br/>確認或可能遭入侵的特權存取，且涉及存放會員資料的系統；正在進行的資料竊取；勒索 | 1 hour<br/>1 小時 | 4 hours<br/>4 小時 | CIO immediately; CEO and Privacy & Legal within 2 hours<br/>立即通知資訊長；2 小時內通知執行長與隱私與法務 |
-| P2 High<br/>P2 高 | Suspicious privileged or remote access not yet confirmed<br/>尚未確認的可疑特權或遠端存取 | 4 hours<br/>4 小時 | 24 hours<br/>24 小時 | IR Lead and CIO<br/>事件應變負責人與資訊長 |
-| P3 Medium<br/>P3 中 | Single anomalous event with no evidence of access to member data<br/>單一異常事件，且無存取會員資料的跡象 | 1 business day<br/>1 個工作天 | 3 business days<br/>3 個工作天 | IR Lead; Third-Party Manager if a provider account is involved<br/>事件應變負責人；涉及服務商帳號時通知第三方管理窗口 |
-| P4 Low<br/>P4 低 | Blocked attempt or policy breach with no impact<br/>已阻擋的嘗試或無影響的政策違規 | 3 business days<br/>3 個工作天 | Not required<br/>無須圍堵 | Handled as a service request<br/>以服務請求處理 |
+| P1 Critical <br/>P1 重大 | Confirmed or likely compromise of privileged access to systems holding member data; active data extraction; extortion <br/>確認或可能遭入侵的特權存取，且涉及存放會員資料的系統；正在進行的資料竊取；勒索 | 1 hour <br/>1 小時 | 4 hours <br/>4 小時 | CIO immediately; CEO and Privacy & Legal within 2 hours <br/>立即通知資訊長；2 小時內通知執行長與隱私與法務 |
+| P2 High <br/>P2 高 | Suspicious privileged or remote access not yet confirmed <br/>尚未確認的可疑特權或遠端存取 | 4 hours <br/>4 小時 | 24 hours <br/>24 小時 | IR Lead and CIO <br/>事件應變負責人與資訊長 |
+| P3 Medium <br/>P3 中 | Single anomalous event with no evidence of access to member data <br/>單一異常事件，且無存取會員資料的跡象 | 1 business day <br/>1 個工作天 | 3 business days <br/>3 個工作天 | IR Lead; Third-Party Manager if a provider account is involved <br/>事件應變負責人；涉及服務商帳號時通知第三方管理窗口 |
+| P4 Low <br/>P4 低 | Blocked attempt or policy breach with no impact <br/>已阻擋的嘗試或無影響的政策違規 | 3 business days <br/>3 個工作天 | Not required <br/>無須圍堵 | Handled as a service request <br/>以服務請求處理 |
 
 Severity can be raised at any time as evidence changes. Severity sets the response pace; it does not decide whether a notification is required, which is assessed separately in Section 14. The basis for each response time is recorded in Section 17.
 
 嚴重度可隨證據變化隨時升級。嚴重度決定應變的節奏，但不決定是否需要通報；通報與否另於第 14 節評估。各回應時間的依據記錄於第 17 節。
 
-## 6. Roles and Responsibilities｜角色與權責
+<br/>
+
+---------
+
+<h2 id="s6">6. Roles and Responsibilities｜角色與權責</h2>
 
 * CEO: accountable for regulator notification, extortion decisions and external statements<br/>
 執行長：對主管機關通報、勒索決策與對外聲明負最終責任
@@ -107,38 +130,46 @@ Severity can be raised at any time as evidence changes. Severity sets the respon
 * Third-Party Manager: revokes and verifies provider access, and requests evidence from providers<br/>
 第三方管理窗口：撤銷與查證服務商存取權，並向服務商索取證據
 
-| Activity<br/>活動 | CEO<br/>執行長 | CIO<br/>資訊長 | IR Lead<br/>事件應變負責人 | IT Ops<br/>資訊維運 | Privacy & Legal<br/>隱私與法務 | Comms<br/>公關溝通 | Third-Party Mgr<br/>第三方管理窗口 |
+| Activity (活動) | CEO (執行長) | CIO (資訊長) | IR Lead (事件應變負責人) | IT Ops (資訊維運) | Privacy & Legal (隱私與法務) | Comms (公關溝通) | Third-Party Mgr (第三方管理窗口) |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Triage, declare and set severity<br/>分級、宣告並判定嚴重度 | I | A | R | C | C | I | C |
-| Contain and revoke third-party access<br/>圍堵並撤銷第三方存取 | I | A | R | R | I | I | R |
-| Assess breach and notify regulators<br/>評估外洩並通報主管機關 | A | C | C | I | R | C | I |
-| Decide on an extortion demand<br/>決定如何回應勒索要求 | A | C | C | I | R | C | I |
-| Communicate with members and media<br/>與會員及媒體溝通 | A | C | I | I | C | R | I |
-| Restore systems and confirm integrity<br/>還原系統並確認完整性 | I | A | C | R | I | I | C |
-| Post-incident review and remediation<br/>事後檢討與改善 | I | A | R | C | C | C | C |
+| Triage, declare and set severity <br/>分級、宣告並判定嚴重度 | I | A | R | C | C | I | C |
+| Contain and revoke third-party access <br/>圍堵並撤銷第三方存取 | I | A | R | R | I | I | R |
+| Assess breach and notify regulators <br/>評估外洩並通報主管機關 | A | C | C | I | R | C | I |
+| Decide on an extortion demand <br/>決定如何回應勒索要求 | A | C | C | I | R | C | I |
+| Communicate with members and media <br/>與會員及媒體溝通 | A | C | I | I | C | R | I |
+| Restore systems and confirm integrity <br/>還原系統並確認完整性 | I | A | C | R | I | I | C |
+| Post-incident review and remediation <br/>事後檢討與改善 | I | A | R | C | C | C | C |
 
 R = Responsible (does the work), A = Accountable (single role that signs off), C = Consulted, I = Informed.
 
 R = 執行者，A = 負責核定的唯一角色，C = 諮詢對象，I = 知會對象。
 
-## 7. Communications｜溝通
+<br/>
 
-| Audience<br/>對象 | Content<br/>內容 | Trigger and Cadence<br/>時機與頻率 | Owner<br/>負責人 |
+---------
+
+<h2 id="s7">7. Communications｜溝通</h2>
+
+| Audience (對象) | Content (內容) | Trigger and Cadence (時機與頻率) | Owner (負責人) |
 | --- | --- | --- | --- |
-| CEO and Board<br/>執行長與董事會 | Known impact, open questions, containment status and decisions needed<br/>已知影響、待釐清事項、圍堵狀態與待決事項 | At P1 declaration, then every 2 hours until contained; daily after<br/>宣告 P1 時，之後圍堵前每 2 小時一次；其後每日一次 | CIO<br/>資訊長 |
-| Technology and business owners<br/>技術與業務負責人 | Affected services, approved actions, change freeze, workarounds<br/>受影響服務、核准行動、變更凍結、替代作業 | At activation and at each scope change<br/>啟動時及每次範圍變動時 | IR Lead<br/>事件應變負責人 |
-| Privacy & Legal<br/>隱私與法務 | Data types, affected people, awareness time, evidence held<br/>資料類型、受影響對象、知悉時間、已保全證據 | Immediately when member or health data may be involved<br/>可能涉及會員或健康資料時立即通知 | IR Lead<br/>事件應變負責人 |
-| APRA | Material information security incident notice<br/>重大資訊安全事件通報 | Within 72 hours of awareness (CPS 234)<br/>知悉後 72 小時內 (CPS 234) | Privacy & Legal<br/>隱私與法務 |
-| OAIC and affected members<br/>OAIC 與受影響會員 | Eligible data breach statement and steps members can take<br/>應通報資料外洩聲明與會員可採取的措施 | As soon as practicable after reasonable grounds are reached<br/>有合理理由相信後儘速通知 | Privacy & Legal; Communications<br/>隱私與法務；公關溝通 |
-| AFP and ASD's ACSC<br/>AFP 與 ASD 轄下 ACSC | Extortion contact, indicators, preserved evidence<br/>勒索聯繫、入侵指標、已保全證據 | On extortion contact or confirmed criminal activity<br/>收到勒索聯繫或確認犯罪活動時 | Privacy & Legal<br/>隱私與法務 |
-| Third-party providers<br/>第三方服務商 | Access suspension, evidence requests and deadlines<br/>存取暫停、證據要求與期限 | When a provider account or system is involved<br/>涉及服務商帳號或系統時 | Third-Party Manager<br/>第三方管理窗口 |
-| Media and investors<br/>媒體與投資人 | Approved statements only; no speculation or investigative detail<br/>僅限核准的聲明；不臆測、不揭露調查細節 | When disclosure is required or the incident becomes public<br/>須公開揭露或事件已公開時 | Communications; CEO<br/>公關溝通；執行長 |
+| CEO and Board <br/>執行長與董事會 | Known impact, open questions, containment status and decisions needed <br/>已知影響、待釐清事項、圍堵狀態與待決事項 | At P1 declaration, then every 2 hours until contained; daily after <br/>宣告 P1 時，之後圍堵前每 2 小時一次；其後每日一次 | CIO <br/>資訊長 |
+| Technology and business owners <br/>技術與業務負責人 | Affected services, approved actions, change freeze, workarounds <br/>受影響服務、核准行動、變更凍結、替代作業 | At activation and at each scope change <br/>啟動時及每次範圍變動時 | IR Lead <br/>事件應變負責人 |
+| Privacy & Legal <br/>隱私與法務 | Data types, affected people, awareness time, evidence held <br/>資料類型、受影響對象、知悉時間、已保全證據 | Immediately when member or health data may be involved <br/>可能涉及會員或健康資料時立即通知 | IR Lead <br/>事件應變負責人 |
+| APRA | Material information security incident notice <br/>重大資訊安全事件通報 | Within 72 hours of awareness ([CPS 234](https://www.apra.gov.au/standards/cps-234)) <br/>知悉後 72 小時內 ([CPS 234](https://www.apra.gov.au/standards/cps-234)) | Privacy & Legal <br/>隱私與法務 |
+| OAIC and affected members <br/>OAIC 與受影響會員 | Eligible data breach statement and steps members can take <br/>應通報資料外洩聲明與會員可採取的措施 | As soon as practicable after reasonable grounds are reached <br/>有合理理由相信後儘速通知 | Privacy & Legal; Communications <br/>隱私與法務；公關溝通 |
+| AFP and [ASD's ACSC](https://www.cyber.gov.au/report-a-cyber-security-incident) <br/>AFP 與 [ASD 轄下 ACSC](https://www.cyber.gov.au/report-a-cyber-security-incident) | Extortion contact, indicators, preserved evidence <br/>勒索聯繫、入侵指標、已保全證據 | On extortion contact or confirmed criminal activity <br/>收到勒索聯繫或確認犯罪活動時 | Privacy & Legal <br/>隱私與法務 |
+| Third-party providers <br/>第三方服務商 | Access suspension, evidence requests and deadlines <br/>存取暫停、證據要求與期限 | When a provider account or system is involved <br/>涉及服務商帳號或系統時 | Third-Party Manager <br/>第三方管理窗口 |
+| Media and investors <br/>媒體與投資人 | Approved statements only; no speculation or investigative detail <br/>僅限核准的聲明；不臆測、不揭露調查細節 | When disclosure is required or the incident becomes public <br/>須公開揭露或事件已公開時 | Communications; CEO <br/>公關溝通；執行長 |
 
 During a P1 incident, the response team uses an out-of-band channel, because an attacker with network access may be able to read corporate email and chat. Provider requests are verified by calling a known number, never by replying to the message or account in question.
 
 P1 事件期間，應變團隊使用帶外溝通管道，因為取得網路存取權的攻擊者可能讀得到公司郵件與即時通訊。服務商的請求一律以已知電話號碼回撥查證，不得直接回覆可疑訊息或帳號。
 
-## 8. Plan and Prepare｜規劃與準備
+<br/>
+
+---------
+
+<h2 id="s8">8. Plan and Prepare｜規劃與準備</h2>
 
 * Keep an inventory of member, claims and former-customer data, with an owner for each data set<br/>
 維護會員、理賠與前客戶資料清冊，並為每個資料集指定負責人
@@ -158,7 +189,11 @@ P1 事件期間，應變團隊使用帶外溝通管道，因為取得網路存�
 * Pre-approve notification templates and an out-of-band communication channel<br/>
 預先核准通報範本與帶外溝通管道
 
-## 9. Detect and Report｜偵測與通報
+<br/>
+
+---------
+
+<h2 id="s9">9. Detect and Report｜偵測與通報</h2>
 
 * EDR, SIEM and identity alerts go to a staffed queue with triage times from Section 5, never to a shared mailbox<br/>
 EDR、SIEM 與身分告警送入依第 5 節分級時限處理的值班佇列，不得送至共用信箱
@@ -172,27 +207,39 @@ EDR、SIEM 與身分告警送入依第 5 節分級時限處理的值班佇列，
 * Any staff member who suspects an incident reports it to the IR Lead<br/>
 任何員工懷疑發生事件時，皆應通報事件應變負責人
 
-## 10. Assess and Decide｜評估與決策
+<br/>
+
+---------
+
+<h2 id="s10">10. Assess and Decide｜評估與決策</h2>
 
 The IR Lead decides whether an event is an incident, sets its severity and, for P1 and P2, declares the incident with the CIO. The declaration time is recorded because it starts the APRA clock and the NDB assessment. Every decision record separates what is confirmed, what is assumed and what is still unknown.
 
 事件應變負責人判定事件是否構成資安事件並設定嚴重度；P1 與 P2 事件則與資訊長共同宣告。宣告時間必須記錄，因為它啟動 APRA 計時與 NDB 評估。每份決策紀錄都要區分已確認、假設與仍未知的事項。
 
-## 11. Contain｜圍堵
+<br/>
 
-| Action<br/>行動 | Evidence that it worked<br/>生效證據 |
+---------
+
+<h2 id="s11">11. Contain｜圍堵</h2>
+
+| Action (行動) | Evidence that it worked (生效證據) |
 | --- | --- |
-| Disable compromised and provider accounts<br/>停用遭入侵帳號與服務商帳號 | Sign-in attempt with the account is denied<br/>以該帳號嘗試登入遭拒 |
-| Revoke VPN sessions and tokens<br/>撤銷 VPN 工作階段與權杖 | No active session remains for the account in VPN and identity logs<br/>VPN 與身分紀錄中該帳號已無作用中的工作階段 |
-| Isolate affected hosts<br/>隔離受影響主機 | EDR shows the host isolated; no new connections in firewall logs<br/>EDR 顯示主機已隔離；防火牆紀錄無新連線 |
-| Block outbound data channels<br/>封鎖資料外傳管道 | Egress monitoring shows no further transfers from the affected segment<br/>外傳監控顯示受影響區段已無後續傳輸 |
-| Preserve evidence<br/>保全證據 | Memory and disk images hashed and logged in the evidence register<br/>記憶體與磁碟映像已計算雜湊值並登錄於證據清冊 |
+| Disable compromised and provider accounts <br/>停用遭入侵帳號與服務商帳號 | Sign-in attempt with the account is denied <br/>以該帳號嘗試登入遭拒 |
+| Revoke VPN sessions and tokens <br/>撤銷 VPN 工作階段與權杖 | No active session remains for the account in VPN and identity logs <br/>VPN 與身分紀錄中該帳號已無作用中的工作階段 |
+| Isolate affected hosts <br/>隔離受影響主機 | EDR shows the host isolated; no new connections in firewall logs <br/>EDR 顯示主機已隔離；防火牆紀錄無新連線 |
+| Block outbound data channels <br/>封鎖資料外傳管道 | Egress monitoring shows no further transfers from the affected segment <br/>外傳監控顯示受影響區段已無後續傳輸 |
+| Preserve evidence <br/>保全證據 | Memory and disk images hashed and logged in the evidence register <br/>記憶體與磁碟映像已計算雜湊值並登錄於證據清冊 |
 
 Containment is complete only when every action has evidence that it took effect, not when the request is sent. If harmful activity continues, the incident returns to active response and the scope is reassessed.
 
 只有在每項行動都有已生效的證據時，圍堵才算完成，而不是送出請求就算完成。若有害活動仍在持續，事件即回到應變階段並重新評估範圍。
 
-## 12. Eradicate｜根除
+<br/>
+
+---------
+
+<h2 id="s12">12. Eradicate｜根除</h2>
 
 * Remove attacker tools and persistence, and rebuild hosts where integrity cannot be confirmed<br/>
 移除攻擊者工具與持續性機制；無法確認完整性的主機一律重建
@@ -210,7 +257,11 @@ Systems are not restored while attacker access may remain.
 
 攻擊者存取可能仍存在時，不得還原系統。
 
-## 13. Recover｜復原
+<br/>
+
+---------
+
+<h2 id="s13">13. Recover｜復原</h2>
 
 Systems are restored from clean images within the recovery time objectives set by the business impact analysis. Recovery is accepted only when all of the following are met:
 
@@ -235,27 +286,35 @@ Affected systems remain under enhanced monitoring for at least 7 days after reco
 
 復原完成後，受影響系統至少持續加強監控 7 天。
 
-## 14. Notify Regulators and Individuals｜通報主管機關與當事人
+<br/>
 
-* APRA: notify a material information security incident within 72 hours of becoming aware of it (CPS 234, paragraph 35)<br/>
-APRA：知悉重大資訊安全事件後 72 小時內通報 (CPS 234 第 35 段)
+---------
 
-* NDB scheme: if an eligible data breach is suspected, complete an assessment within 30 days (Privacy Act 1988, s 26WH)<br/>
-NDB 制度：懷疑發生應通報資料外洩時，須於 30 天內完成評估 (1988 年隱私法第 26WH 條)
+<h2 id="s14">14. Notify Regulators and Individuals｜通報主管機關與當事人</h2>
 
-* Once there are reasonable grounds to believe an eligible data breach has occurred, notify the OAIC and affected individuals as soon as practicable (ss 26WK-26WL)<br/>
-有合理理由相信已發生應通報資料外洩時，須儘速通知 OAIC 與受影響個人 (第 26WK 至 26WL 條)
+* APRA: notify a material information security incident within 72 hours of becoming aware of it ([CPS 234, paragraph 35](https://www.apra.gov.au/standards/cps-234))<br/>
+APRA：知悉重大資訊安全事件後 72 小時內通報 ([CPS 234 第 35 段](https://www.apra.gov.au/standards/cps-234))
+
+* NDB scheme: if an eligible data breach is suspected, complete an assessment within 30 days ([Privacy Act 1988, s 26WH](https://www.legislation.gov.au/C2004A03712/latest/text))<br/>
+NDB 制度：懷疑發生應通報資料外洩時，須於 30 天內完成評估 ([1988 年隱私法第 26WH 條](https://www.legislation.gov.au/C2004A03712/latest/text))
+
+* Once there are reasonable grounds to believe an eligible data breach has occurred, notify the OAIC and affected individuals as soon as practicable ([ss 26WK-26WL](https://www.legislation.gov.au/C2004A03712/latest/text))<br/>
+有合理理由相信已發生應通報資料外洩時，須儘速通知 OAIC 與受影響個人 ([第 26WK 至 26WL 條](https://www.legislation.gov.au/C2004A03712/latest/text))
 
 * Record the awareness time, the decision, its rationale and proof of submission for every notification decision<br/>
 每項通報決策都須記錄知悉時間、決策內容、理由與送件證明
 
-## 15. Learn Lessons｜經驗學習
+<br/>
+
+---------
+
+<h2 id="s15">15. Learn Lessons｜經驗學習</h2>
 
 A post-incident review is held within 10 business days of closure. It identifies which assumption failed first, what evidence changed decisions and what the team could not observe. Each remediation action has an owner, a priority and a test that proves it works; an action is not closed when a document is merely updated.
 
 事件結案後 10 個工作天內舉行事後檢討，找出最先失效的假設、改變決策的證據，以及團隊無法觀察到的部分。每項改善行動都有負責人、優先順序，以及證明其有效的測試；僅更新文件不代表行動完成。
 
-Closure checklist / 結案檢查表
+<b>Closure Checklist｜結案檢查表</b>
 
 * Scope separates confirmed impact, assessed exposure and unexamined systems<br/>
 範圍紀錄區分已確認影響、評估暴露與尚未檢查的系統
@@ -275,22 +334,45 @@ Closure checklist / 結案檢查表
 * Residual risks have owners and either a remediation deadline or a recorded acceptance<br/>
 殘餘風險皆有負責人，並有改善期限或風險接受紀錄
 
-## 16. Testing and Maintenance｜測試與維護
+<br/>
+
+---------
+
+<h2 id="s16">16. Testing and Maintenance｜測試與維護</h2>
 
 The plan is tested by tabletop exercise twice a year and reviewed every year and after every P1 incident or exercise. Each exercise tests both a path where the response succeeds and a path where it fails, so that notification, extortion and member support steps are also exercised.
 
 本計畫每半年以桌上演練測試一次，並每年及每次 P1 事件或演練後審查。每次演練都同時測試應變成功與失敗的路徑，讓通報、勒索應變與會員支援步驟也能經過演練。
 
-## 17. Basis of Response Times｜回應時間的依據
+<br/>
 
-| Time<br/>時間 | Basis Type<br/>依據類型 | Basis<br/>依據 |
+---------
+
+<h2 id="s17">17. Basis of Response Times｜回應時間的依據</h2>
+
+| Time (時間) | Basis Type (依據類型) | Basis (依據) |
 | --- | --- | --- |
-| APRA notice within 72 hours<br/>72 小時內通報 APRA | Regulatory<br/>法規要求 | CPS 234, paragraph 35<br/>CPS 234 第 35 段 |
-| NDB assessment within 30 days<br/>30 天內完成 NDB 評估 | Regulatory<br/>法規要求 | Privacy Act 1988, s 26WH<br/>1988 年隱私法第 26WH 條 |
-| P1 triage 1 hour, containment 4 hours<br/>P1 分級 1 小時、圍堵 4 小時 | Assumption<br/>假設 | Containment must finish well inside the APRA window and before extraction at scale; in the case reference, bulk extraction began about one day after the first EDR alerts (alleged)<br/>圍堵須遠早於 APRA 期限完成，並早於大規模竊取；個案參考中大量竊取約於首批 EDR 告警後一天開始 (指控) |
-| P2 triage 4 hours, containment 24 hours<br/>P2 分級 4 小時、圍堵 24 小時 | Assumption<br/>假設 | Resolved within one business day so a P2 can be raised to P1 before the next stage of an intrusion<br/>於一個工作天內處理，以便在入侵進入下一階段前升級為 P1 |
-| P3 and P4 times<br/>P3 與 P4 時限 | Assumption<br/>假設 | Verified within normal working hours<br/>於正常工作時間內查證 |
-| Board updates every 2 hours during P1<br/>P1 期間每 2 小時向董事會更新 | Assumption<br/>假設 | Aligned with the P1 containment window so the Board sees each containment decision<br/>配合 P1 圍堵時限，使董事會掌握每項圍堵決策 |
-| Enhanced monitoring 7 days<br/>加強監控 7 天 | Assumption<br/>假設 | Covers at least one full weekly business cycle after recovery<br/>涵蓋復原後至少一個完整的每週業務循環 |
-| Post-incident review within 10 business days<br/>10 個工作天內完成事後檢討 | Assumption<br/>假設 | Lessons are captured while evidence and recollection are fresh<br/>趁證據與記憶仍清晰時整理經驗 |
-| Recovery within RTOs<br/>於 RTO 內復原 | Assumption<br/>假設 | RTO values come from a business impact analysis outside this plan<br/>RTO 數值取自本計畫範圍外的業務衝擊分析 |
+| APRA notice within 72 hours <br/>72 小時內通報 APRA | Regulatory <br/>法規要求 | [CPS 234, paragraph 35](https://www.apra.gov.au/standards/cps-234) <br/>[CPS 234 第 35 段](https://www.apra.gov.au/standards/cps-234) |
+| NDB assessment within 30 days <br/>30 天內完成 NDB 評估 | Regulatory <br/>法規要求 | [Privacy Act 1988, s 26WH](https://www.legislation.gov.au/C2004A03712/latest/text) <br/>[1988 年隱私法第 26WH 條](https://www.legislation.gov.au/C2004A03712/latest/text) |
+| P1 triage 1 hour, containment 4 hours <br/>P1 分級 1 小時、圍堵 4 小時 | Assumption <br/>假設 | Containment must finish well inside the APRA window and before extraction at scale; in the case reference, bulk extraction began about one day after the first EDR alerts (alleged) <br/>圍堵須遠早於 APRA 期限完成，並早於大規模竊取；個案參考中大量竊取約於首批 EDR 告警後一天開始 (指控) |
+| P2 triage 4 hours, containment 24 hours <br/>P2 分級 4 小時、圍堵 24 小時 | Assumption <br/>假設 | Resolved within one business day so a P2 can be raised to P1 before the next stage of an intrusion <br/>於一個工作天內處理，以便在入侵進入下一階段前升級為 P1 |
+| P3 and P4 times <br/>P3 與 P4 時限 | Assumption <br/>假設 | Verified within normal working hours <br/>於正常工作時間內查證 |
+| Board updates every 2 hours during P1 <br/>P1 期間每 2 小時向董事會更新 | Assumption <br/>假設 | Aligned with the P1 containment window so the Board sees each containment decision <br/>配合 P1 圍堵時限，使董事會掌握每項圍堵決策 |
+| Enhanced monitoring 7 days <br/>加強監控 7 天 | Assumption <br/>假設 | Covers at least one full weekly business cycle after recovery <br/>涵蓋復原後至少一個完整的每週業務循環 |
+| Post-incident review within 10 business days <br/>10 個工作天內完成事後檢討 | Assumption <br/>假設 | Lessons are captured while evidence and recollection are fresh <br/>趁證據與記憶仍清晰時整理經驗 |
+| Recovery within RTOs <br/>於 RTO 內復原 | Assumption <br/>假設 | RTO values come from a business impact analysis outside this plan <br/>RTO 數值取自本計畫範圍外的業務衝擊分析 |
+
+<br/>
+
+---------
+
+<h2 id="reference">Reference｜參考</h2>
+
+* [APRA] [Prudential Standard CPS 234 Information Security](https://www.apra.gov.au/standards/cps-234)<br/>
+* [Federal Register of Legislation] [Privacy Act 1988](https://www.legislation.gov.au/C2004A03712/latest/text)<br/>
+* [OAIC] [Notifiable data breaches](https://www.oaic.gov.au/privacy/notifiable-data-breaches)<br/>
+* [ASD's ACSC] [Report a cyber security incident](https://www.cyber.gov.au/report-a-cyber-security-incident)<br/>
+* [ISO] [ISO/IEC 27035-1:2023 Information security incident management, Part 1: Principles and process](https://www.iso.org/standard/78973.html)<br/>
+* [NIST] [SP 800-61 Rev. 3 Incident Response Recommendations and Considerations for Cybersecurity Risk Management](https://doi.org/10.6028/NIST.SP.800-61r3)<br/>
+* [NIST] [The NIST Cybersecurity Framework (CSF) 2.0](https://doi.org/10.6028/NIST.CSWP.29)<br/>
+<br/>
