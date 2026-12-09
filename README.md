@@ -277,9 +277,9 @@ Response times need a stated basis. Only the notification deadlines in this plan
 
 回應時間必須寫明依據。本計畫中只有通報期限來自法規，分級與圍堵時間都是 Coralbay 自行訂定的選擇，因此計畫記錄了每個時間的推算方式。計畫中沒有說明來源的數字，既無法向主管機關或稽核員說明，也無法在情況改變時合理調整。
 
-Third-party access is part of an organisation's own attack surface. In the exercise, the earliest chance to stop the intrusion depended on how a provider's answer was verified. Requirements for third-party administrators, such as managed devices, MFA, just-in-time privilege and out-of-band verification, need to be enforced by technical controls as well as written into contracts.
+Third-party access is part of an organisation's own attack surface. In the exercise, the earliest chance to stop the intrusion depended on how a provider's answer was verified. Requirements for third-party administrators, such as managed devices, MFA, just-in-time privilege and out-of-band verification, need to be enforced by technical controls as well as written into contracts. Data-layer controls such as encryption and masking must pass the same test: can someone holding a privileged account get around them? In this case they cannot stop an attacker with top privilege, so they reduce what can be used, not whether data can be taken.
 
-第三方存取屬於組織本身攻擊面的一部分。在演練中，阻止入侵的最早機會取決於如何查證服務商的回覆。對第三方管理員的要求，例如受管理裝置、MFA、即時特權與帶外查證，除了寫入合約，也必須以技術控制強制執行。
+第三方存取屬於組織本身攻擊面的一部分。在演練中，阻止入侵的最早機會取決於如何查證服務商的回覆。對第三方管理員的要求，例如受管理裝置、MFA、即時特權與帶外查證，除了寫入合約，也必須以技術控制強制執行。加密與遮罩等資料層控制也必須通過同一個檢驗：持有特權帳號的人能否繞過？在本案中，這些控制擋不住取得最高權限的攻擊者，因此它們降低的是遭竊資料的可用性，而不是資料能否被拿走。
 
 The consequences of a breach continue long after recovery. Following the incident, APRA raised Medibank's capital requirement by $250 million and the OAIC began civil penalty proceedings. An incident response plan therefore needs to cover regulator engagement and evidence handling as well as the technical response.
 
