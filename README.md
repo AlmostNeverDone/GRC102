@@ -36,8 +36,8 @@ The plan is structured on the ISO/IEC 27035-1:2023 incident management phases an
 * Define severity levels with response times, and state the basis for every time and score<br/>
 定義嚴重度分級與回應時間，並說明每個時間與分數的依據
 
-* Build APRA CPS 234 and Notifiable Data Breaches deadlines into the response<br/>
-將 APRA CPS 234 與資料外洩通報 (NDB) 的時限納入應變流程
+* Build SOCI Act, APRA CPS 234 and Notifiable Data Breaches deadlines into the response<br/>
+將 SOCI 法、APRA CPS 234 與資料外洩通報 (NDB) 的時限納入應變流程
 
 * Assign incident responsibilities with a RACI matrix, including third-party IT providers<br/>
 以 RACI 矩陣分配事件權責，並納入第三方 IT 服務商
@@ -71,7 +71,7 @@ The plan is structured on the ISO/IEC 27035-1:2023 incident management phases an
 | Severity and Escalation <br/>嚴重度與升級            | P1-P4 Severity Levels, Escalation Matrix <br/>P1-P4 嚴重度分級、升級矩陣 |
 | Roles and Responsibilities <br/>角色與權責           | RACI Matrix <br/>RACI 權責矩陣 |
 | Communications <br/>溝通                             | Communication Matrix, Out-of-Band Channel <br/>溝通矩陣、帶外溝通管道 |
-| Regulatory Notification <br/>主管機關通報            | APRA CPS 234, Privacy Act 1988 (NDB Scheme) <br/>APRA CPS 234、1988 年隱私法 (NDB 通報機制) |
+| Regulatory Notification <br/>主管機關通報            | SOCI Act 2018 (Part 2B), Cyber Security Act 2024 (Part 3), APRA CPS 234, Privacy Act 1988 (NDB Scheme) <br/>2018 年關鍵基礎設施安全法 (第 2B 部)、2024 年網路安全法 (第 3 部)、APRA CPS 234、1988 年隱私法 (NDB 通報機制) |
 | Exercise Design <br/>演練設計                        | Tabletop Exercise, Injects, Main and Contingency Branches, Scoring and Debrief <br/>桌上演練、演練事件、主分支與應變分支、評分與檢討 |
 | Incident Reporting <br/>事件報告                     | Incident Report Template, Response Metrics, Timeline Chart <br/>事件報告範本、回應時間指標、時間軸圖 |
 | Risk Assessment <br/>風險評估                        | 5×5 Likelihood × Impact, Rating Basis, Residual Risk <br/>5×5 可能性 × 衝擊、評分依據、殘餘風險 |
@@ -94,8 +94,8 @@ Markdown、試算表軟體與文書處理軟體
 * ISO/IEC 27035-1:2023, NIST SP 800-61 Rev. 3 and NIST CSF 2.0<br/>
 ISO/IEC 27035-1:2023、NIST 事件應變指引與網路安全框架
 
-* APRA CPS 234 and OAIC Notifiable Data Breaches guidance<br/>
-APRA 資訊安全標準與 OAIC 資料外洩通報指引
+* SOCI Act, Cyber Security Act 2024, APRA CPS 234 and OAIC Notifiable Data Breaches guidance<br/>
+關鍵基礎設施安全法、網路安全法、APRA 資訊安全標準與 OAIC 資料外洩通報指引
 
 * OAIC concise statement and alleged timeline for the Medibank breach<br/>
 OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
@@ -170,8 +170,8 @@ OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
 * Assumed the T+1 alerts were missed, as alleged in the case reference, to test the notification, <br/>extortion and member support steps that the main branch never reached.<br/>
 假設 T+1 的告警遭遺漏 (與個案參考的指控相同)，以測試主分支未觸及的通報、勒索應變與會員支援步驟<br/>
 <br />
-* The plan met the APRA and NDB deadlines from the point of detection, but could only reduce harm: <br/>publication of member data could not be prevented once extraction had succeeded.<br/>
-計畫自偵測起符合 APRA 與 NDB 期限，但只能減輕損害：<br/>資料一旦遭竊取成功，就無法阻止會員資料公開<br/>
+* The plan met the ACSC, APRA and NDB deadlines from the point of detection, but could only reduce harm: <br/>publication of member data could not be prevented once extraction had succeeded.<br/>
+計畫自偵測起符合 ACSC、APRA 與 NDB 期限，但只能減輕損害：<br/>資料一旦遭竊取成功，就無法阻止會員資料公開<br/>
 <br />
 <br />
 <b>Task 4-1: Incident Report<br/> (事件報告)</b><br/>
@@ -236,9 +236,9 @@ In the main branch, the plan contained the incident on the day of the first EDR 
 
 在主分支中，計畫於首次 EDR 告警當天、大量竊取開始之前完成圍堵。這取決於告警送進有人值班、1 小時內分級的佇列。T-11 的更早機會之所以錯失，是因為服務商的確認未經獨立查證就被接受；這項發現與抗釣魚 MFA 並列為兩項立即執行的修補行動。
 
-The contingency branch showed the limits of any response plan. Once data had been extracted, the plan could still meet the APRA and NDB deadlines and handle the extortion demand under an agreed policy, but it could not prevent publication. For Coralbay, the controls that matter most are the ones that act before extraction: MFA, owned alerts and egress monitoring.
+The contingency branch showed the limits of any response plan. Once data had been extracted, the plan could still meet the ACSC, APRA and NDB deadlines and handle the extortion demand under an agreed policy, but it could not prevent publication. For Coralbay, the controls that matter most are the ones that act before extraction: MFA, owned alerts and egress monitoring.
 
-應變分支則顯示了任何應變計畫的極限。資料一旦遭竊取，計畫仍能符合 APRA 與 NDB 期限，並依既定政策處理勒索要求，但無法阻止資料公開。對 Coralbay 而言，最關鍵的是在竊取發生前發揮作用的控制：MFA、有人負責的告警，以及外傳監控。
+應變分支則顯示了任何應變計畫的極限。資料一旦遭竊取，計畫仍能符合 ACSC、APRA 與 NDB 期限，並依既定政策處理勒索要求，但無法阻止資料公開。對 Coralbay 而言，最關鍵的是在竊取發生前發揮作用的控制：MFA、有人負責的告警，以及外傳監控。
 
 <br />
 <br />
@@ -276,6 +276,8 @@ The consequences of a breach continue long after recovery. Following the inciden
 * [OAIC] [Australian Information Commissioner v Medibank Private Limited, concise statement](https://www.oaic.gov.au/__data/assets/pdf_file/0025/221974/Australian-Information-Commissioner-v-Medibank-Private-Limited-concise-statement.pdf)<br/>
 * [APRA] [APRA takes action against Medibank Private in relation to cyber incident](https://www.apra.gov.au/news-and-publications/apra-takes-action-against-medibank-private-relation-cyber-incident)<br/>
 * [APRA] [Prudential Standard CPS 234 Information Security](https://www.apra.gov.au/standards/cps-234)<br/>
+* [Federal Register of Legislation] [Security of Critical Infrastructure Act 2018](https://www.legislation.gov.au/C2018A00029/latest/text)<br/>
+* [Federal Register of Legislation] [Cyber Security Act 2024](https://www.legislation.gov.au/C2024A00098/latest/text)<br/>
 * [OAIC] [Quick reference guide for responding to data breaches](https://www.oaic.gov.au/privacy/notifiable-data-breaches/quick-reference-guide-for-responding-to-data-breaches)<br/>
 * [NIST] [SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management](https://csrc.nist.gov/pubs/sp/800/61/r3/final)<br/>
 * [NIST] [The NIST Cybersecurity Framework (CSF) 2.0](https://doi.org/10.6028/NIST.CSWP.29)<br/>
