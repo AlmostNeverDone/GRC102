@@ -8,9 +8,9 @@
 
 <h2>Outline｜專題簡介</h2>
 
-This project develops and tests a cyber incident response plan for Coralbay Health, a fictional Australian private health insurer that holds member health and claims data and relies on third-party IT service providers and a managed security provider. Using a fictional organisation allows the plan to define internal details such as roles, risk owners and control status without describing any real company.
+This project assesses risk and develops a response plan for Coralbay Health, a fictional APRA-regulated Australian private health insurer that holds member health and claims data and relies on third-party IT service providers and a managed security provider. Using a fictional organisation allows the plan to define internal details such as roles, risk owners and control status without describing any real company.
 
-本專題為 Coralbay Health 制定並測試網路事件應變計畫。Coralbay Health 是一家虛構的澳洲私人健康保險公司，持有會員健康與理賠資料，並仰賴第三方 IT 服務商與委外資安服務商。採用虛構組織，使計畫能自由設定角色、風險負責人與控制狀態等內部細節，而不涉及任何真實公司的內部狀況。
+本專題為 Coralbay Health 進行風險評估並制定應變計畫。Coralbay Health 是一家虛構、受 APRA 監管的澳洲私人健康保險公司，持有會員健康與理賠資料，並仰賴第三方 IT 服務商與委外資安服務商。採用虛構組織，使計畫能自由設定角色、風險負責人與控制狀態等內部細節，而不涉及任何真實公司的內部狀況。
 
 The plan is informed by a real case: the data breach Medibank disclosed in October 2022, which exposed the personal and health information of about 9.7 million current and former customers. After Medibank refused to pay a ransom, stolen records were published on the dark web between November and December 2022.
 
@@ -38,6 +38,9 @@ The plan is structured on the ISO/IEC 27035-1:2023 incident management phases an
 
 * Build SOCI Act, APRA CPS 234 and Notifiable Data Breaches deadlines into the response<br/>
 將 SOCI 法、APRA CPS 234 與資料外洩通報 (NDB) 的時限納入應變流程
+
+* Apply APRA CPS 230 to define critical operations, tolerance levels and material service providers<br/>
+依 APRA CPS 230 定義關鍵營運、容忍度與重大服務提供者
 
 * Assign incident responsibilities with a RACI matrix, including third-party IT providers<br/>
 以 RACI 矩陣分配事件權責，並納入第三方 IT 服務商
@@ -72,6 +75,7 @@ The plan is structured on the ISO/IEC 27035-1:2023 incident management phases an
 | Roles and Responsibilities <br/>角色與權責           | RACI Matrix <br/>RACI 權責矩陣 |
 | Communications <br/>溝通                             | Communication Matrix, Out-of-Band Channel <br/>溝通矩陣、帶外溝通管道 |
 | Regulatory Notification <br/>主管機關通報            | SOCI Act 2018 (Part 2B), Cyber Security Act 2024 (Part 3), APRA CPS 234, Privacy Act 1988 (NDB Scheme) <br/>2018 年關鍵基礎設施安全法 (第 2B 部)、2024 年網路安全法 (第 3 部)、APRA CPS 234、1988 年隱私法 (NDB 通報機制) |
+| Operational Resilience <br/>營運韌性                 | CPS 230, CPG 230, Critical Operations, Tolerance Levels, Material Service Providers <br/>CPS 230、CPG 230、關鍵營運、容忍度、重大服務提供者 |
 | Exercise Design <br/>演練設計                        | Tabletop Exercise, Injects, Main and Contingency Branches, Scoring and Debrief <br/>桌上演練、演練事件、主分支與應變分支、評分與檢討 |
 | Incident Reporting <br/>事件報告                     | Incident Report Template, Response Metrics, Timeline Chart <br/>事件報告範本、回應時間指標、時間軸圖 |
 | Risk Assessment <br/>風險評估                        | 5×5 Likelihood × Impact, Rating Basis, Residual Risk <br/>5×5 可能性 × 衝擊、評分依據、殘餘風險 |
@@ -94,8 +98,8 @@ Markdown、試算表軟體與文書處理軟體
 * ISO/IEC 27035-1:2023, NIST SP 800-61 Rev. 3 and NIST CSF 2.0<br/>
 ISO/IEC 27035-1:2023、NIST 事件應變指引與網路安全框架
 
-* SOCI Act, Cyber Security Act 2024, APRA CPS 234 and OAIC Notifiable Data Breaches guidance<br/>
-關鍵基礎設施安全法、網路安全法、APRA 資訊安全標準與 OAIC 資料外洩通報指引
+* SOCI Act, Cyber Security Act 2024, APRA CPS 234, CPS 230 and CPG 230, and OAIC Notifiable Data Breaches guidance<br/>
+關鍵基礎設施安全法、網路安全法、APRA CPS 234、CPS 230 與 CPG 230，以及 OAIC 資料外洩通報指引
 
 * OAIC concise statement and alleged timeline for the Medibank breach<br/>
 OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
@@ -124,7 +128,7 @@ OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
 <h2>Practice｜實踐</h2>
 
 <p align="center">
-<b>Task 1: Incident Response Plan<br/> (事件應變計畫)</b><br/>
+<b>Task 1-1: Incident Response Plan<br/> (事件應變計畫)</b><br/>
 <a href="IR-Plan.md">IR-Plan.md</a>
 <br />
 * Wrote the plan as a single document in the order the response is carried out: purpose, scope, severity levels, roles, <br/>communications, detection, assessment, containment, eradication, recovery, notification and lessons learned.<br/>
@@ -135,6 +139,16 @@ OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
 <br />
 * Required evidence that each containment action took effect, set acceptance criteria for recovery, <br/>and added a communication matrix and a closure checklist.<br/>
 要求每項圍堵行動都要有已生效的證據，訂定復原驗收條件，並加入溝通矩陣與結案檢查表<br/>
+<br />
+<br />
+<b>Task 1-2: Operational Resilience under CPS 230<br/> (CPS 230 營運韌性)</b><br/>
+<img src="截圖網址" height="80%" width="80%" alt="Operational Resilience under CPS 230"/>
+<br />
+* Defined three critical operations with tolerance levels for maximum disruption, maximum data loss and minimum service, <br/>each labelled as an assumption with its derivation.<br/>
+定義三項關鍵營運，並為最長中斷時間、最大資料損失與最低服務水準設定容忍度，<br/>每項皆標示為假設並附推算方式<br/>
+<br />
+* Registered the third-party IT provider and managed security provider as material service providers, <br/>and used the Code Spaces breach from GRC101 to test whether critical operations survive a provider failing within a day.<br/>
+將第三方 IT 服務商與委外資安服務商列為重大服務提供者，<br/>並以 GRC101 的 Code Spaces 事件檢驗服務商在一天內失效時，關鍵營運能否維持<br/>
 <br />
 <br />
 <b>Task 2-1: Complex Risks and Rating Basis<br/> (複雜風險與評分依據)</b><br/>
@@ -276,6 +290,8 @@ The consequences of a breach continue long after recovery. Following the inciden
 * [OAIC] [Australian Information Commissioner v Medibank Private Limited, concise statement](https://www.oaic.gov.au/__data/assets/pdf_file/0025/221974/Australian-Information-Commissioner-v-Medibank-Private-Limited-concise-statement.pdf)<br/>
 * [APRA] [APRA takes action against Medibank Private in relation to cyber incident](https://www.apra.gov.au/news-and-publications/apra-takes-action-against-medibank-private-relation-cyber-incident)<br/>
 * [APRA] [Prudential Standard CPS 234 Information Security](https://www.apra.gov.au/standards/cps-234)<br/>
+* [APRA] [Prudential Standard CPS 230 Operational Risk Management](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)<br/>
+* [APRA] [Prudential Practice Guide CPG 230 Operational Risk Management](https://www.apra.gov.au/system/files/2026-05/Prudential%20Practice%20Guide%20CPG%20230%20-%20Operational%20Risk%20Management%20-%20clean.pdf)<br/>
 * [Federal Register of Legislation] [Security of Critical Infrastructure Act 2018](https://www.legislation.gov.au/C2018A00029/latest/text)<br/>
 * [Federal Register of Legislation] [Cyber Security Act 2024](https://www.legislation.gov.au/C2024A00098/latest/text)<br/>
 * [OAIC] [Quick reference guide for responding to data breaches](https://www.oaic.gov.au/privacy/notifiable-data-breaches/quick-reference-guide-for-responding-to-data-breaches)<br/>
