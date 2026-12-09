@@ -8,7 +8,7 @@ Coralbay Health 網路事件應變計畫
 
 <h2 id="document-control">Document Control｜文件管控</h2>
 
-| Item (項目) | Detail (內容) |
+| Item <br/>項目 | Detail <br/>內容 |
 | --- | --- |
 | Version <br/>版本 | 1.0 |
 | Owner <br/>負責人 | CIO <br/>資訊長 |
@@ -78,7 +78,7 @@ The primary objective is to contain a P1 incident before data can be extracted a
 
 <h2 id="s4">4. Plan Structure｜計畫架構</h2>
 
-| ISO/IEC 27035-1 Phase (ISO/IEC 27035-1 階段) | Plan Section (計畫章節) | NIST CSF 2.0 Function (NIST CSF 2.0 功能) |
+| ISO/IEC 27035-1 Phase <br/>ISO/IEC 27035-1 階段 | Plan Section <br/>計畫章節 | NIST CSF 2.0 Function <br/>NIST CSF 2.0 功能 |
 | --- | --- | --- |
 | Plan and prepare <br/>規劃與準備 | 5-8 | Govern, Identify, Protect <br/>治理、識別、保護 |
 | Detect and report <br/>偵測與通報 | 9 | Detect <br/>偵測 |
@@ -92,12 +92,12 @@ The primary objective is to contain a P1 incident before data can be extracted a
 
 <h2 id="s5">5. Severity Levels｜嚴重度分級</h2>
 
-| Level (等級) | Definition (定義) | Triage (分級時限) | Containment (圍堵時限) | Escalation (升級對象) |
+| Level <br/>等級 | Definition <br/>定義 | Triage <br/>分級時限 | Containment <br/>圍堵時限 | Escalation <br/>升級對象 |
 | --- | --- | --- | --- | --- |
-| P1 Critical <br/>重大 | Confirmed or likely compromise of privileged access to systems holding member data; active data extraction; extortion <br/>確認或可能遭入侵的特權存取，且涉及存放會員資料的系統；正在進行的資料竊取；勒索 | 1 hour <br/>1 小時 | 4 hours <br/>4 小時 | CIO immediately; CEO and Privacy & Legal within 2 hours <br/>立即通知資訊長；2 小時內通知執行長與隱私與法務 |
-| P2 High <br/>高 | Suspicious privileged or remote access not yet confirmed <br/>尚未確認的可疑特權或遠端存取 | 4 hours <br/>4 小時 | 24 hours <br/>24 小時 | IR Lead and CIO <br/>事件應變負責人與資訊長 |
-| P3 Medium <br/>中 | Single anomalous event with no evidence of access to member data <br/>單一異常事件，且無存取會員資料的跡象 | 1 business day <br/>1 個工作天 | 3 business days <br/>3 個工作天 | IR Lead; Third-Party Manager if a provider account is involved <br/>事件應變負責人；涉及服務商帳號時通知第三方管理窗口 |
-| P4 Low <br/>低 | Blocked attempt or policy breach with no impact <br/>已阻擋的嘗試或無影響的政策違規 | 3 business days <br/>3 個工作天 | Not required <br/>無須圍堵 | Handled as a service request <br/>以服務請求處理 |
+| P1 <br/>Critical <br/>重大 | Confirmed or likely compromise of privileged access to systems holding member data; active data extraction; extortion <br/>確認或可能遭入侵的特權存取，且涉及存放會員資料的系統；正在進行的資料竊取；勒索 | 1 hour <br/>1 小時 | 4 hours <br/>4 小時 | CIO immediately; CEO and Privacy & Legal within 2 hours <br/>立即通知資訊長；2 小時內通知執行長與隱私與法務 |
+| P2 <br/>High <br/>高 | Suspicious privileged or remote access not yet confirmed <br/>尚未確認的可疑特權或遠端存取 | 4 hours <br/>4 小時 | 24 hours <br/>24 小時 | IR Lead and CIO <br/>事件應變負責人與資訊長 |
+| P3 <br/>Medium <br/>中 | Single anomalous event with no evidence of access to member data <br/>單一異常事件，且無存取會員資料的跡象 | 1 business day <br/>1 個工作天 | 3 business days <br/>3 個工作天 | IR Lead; Third-Party Manager if a provider account is involved <br/>事件應變負責人；涉及服務商帳號時通知第三方管理窗口 |
+| P4 <br/>Low <br/>低 | Blocked attempt or policy breach with no impact <br/>已阻擋的嘗試或無影響的政策違規 | 3 business days <br/>3 個工作天 | Not required <br/>無須圍堵 | Handled as a service request <br/>以服務請求處理 |
 
 Severity can be raised at any time as evidence changes. Severity sets the response pace; it does not decide whether a notification is required, which is assessed separately in Section 14. The basis for each response time is recorded in Section 17.
 
@@ -130,7 +130,7 @@ Severity can be raised at any time as evidence changes. Severity sets the respon
 * Third-Party Manager: revokes and verifies provider access, and requests evidence from providers<br/>
 第三方管理窗口：撤銷與查證服務商存取權，並向服務商索取證據
 
-| Activity (活動) | CEO (執行長) | CIO (資訊長) | IR Lead (事件應變負責人) | IT Ops (資訊維運) | Privacy & Legal (隱私與法務) | Comms (公關溝通) | Third-Party Mgr (第三方管理窗口) |
+| Activity <br/>活動 | CEO <br/>執行長 | CIO <br/>資訊長 | IR Lead <br/>事件應變負責人 | IT Ops <br/>資訊維運 | Privacy & Legal <br/>隱私與法務 | Comms <br/>公關溝通 | Third-Party Mgr <br/>第三方管理窗口 |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Triage, declare and set severity <br/>分級、宣告並判定嚴重度 | I | A | R | C | C | I | C |
 | Contain and revoke third-party access <br/>圍堵並撤銷第三方存取 | I | A | R | R | I | I | R |
@@ -150,7 +150,7 @@ R = 執行者，A = 負責核定的唯一角色，C = 諮詢對象，I = 知會�
 
 <h2 id="s7">7. Communications｜溝通</h2>
 
-| Audience (對象) | Content (內容) | Trigger and Cadence (時機與頻率) | Owner (負責人) |
+| Audience <br/>對象 | Content <br/>內容 | Trigger and Cadence <br/>時機與頻率 | Owner <br/>負責人 |
 | --- | --- | --- | --- |
 | CEO and Board <br/>執行長與董事會 | Known impact, open questions, containment status and decisions needed <br/>已知影響、待釐清事項、圍堵狀態與待決事項 | At P1 declaration, then every 2 hours until contained; daily after <br/>宣告 P1 時，之後圍堵前每 2 小時一次；其後每日一次 | CIO <br/>資訊長 |
 | Technology and business owners <br/>技術與業務負責人 | Affected services, approved actions, change freeze, workarounds <br/>受影響服務、核准行動、變更凍結、替代作業 | At activation and at each scope change <br/>啟動時及每次範圍變動時 | IR Lead <br/>事件應變負責人 |
@@ -224,7 +224,7 @@ The IR Lead decides whether an event is an incident, sets its severity and, for 
 
 <h2 id="s11">11. Contain｜圍堵</h2>
 
-| Action (行動) | Evidence that it worked (生效證據) |
+| Action <br/>行動 | Evidence that it worked <br/>生效證據 |
 | --- | --- |
 | Disable compromised and provider accounts <br/>停用遭入侵帳號與服務商帳號 | Sign-in attempt with the account is denied <br/>以該帳號嘗試登入遭拒 |
 | Revoke VPN sessions and tokens <br/>撤銷 VPN 工作階段與權杖 | No active session remains for the account in VPN and identity logs <br/>VPN 與身分紀錄中該帳號已無作用中的工作階段 |
@@ -357,7 +357,7 @@ The plan is tested by tabletop exercise twice a year and reviewed every year and
 
 <h2 id="s17">17. Basis of Response Times｜回應時間的依據</h2>
 
-| Time (時間) | Basis Type (依據類型) | Basis (依據) |
+| Time <br/>時間 | Basis Type <br/>依據類型 | Basis <br/>依據 |
 | --- | --- | --- |
 | ACSC report within 12 or 72 hours <br/>12 或 72 小時內通報 ACSC | Regulatory <br/>法規要求 | [SOCI Act ss 30BC-30BD](https://www.legislation.gov.au/C2018A00029/latest/text); applies because Coralbay's total assets are assumed to exceed AUD 500 million <br/>SOCI 法第 30BC 至 30BD 條；因假設 Coralbay 總資產超過 5 億澳幣而適用 |
 | Ransomware payment report within 72 hours <br/>72 小時內提交贖金支付通報 | Regulatory <br/>法規要求 | [Cyber Security Act 2024, Part 3](https://www.legislation.gov.au/C2024A00098/latest/text) <br/>2024 年網路安全法第 3 部 |
