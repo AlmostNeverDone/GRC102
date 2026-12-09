@@ -1,12 +1,16 @@
-# Cyber Incident Response Plan for a Health Insurer: <br/>Informed by a 2022 Data Breach
+# Cyber Risk Assessment and Incident Response Plan <br/>for an APRA-Regulated Health Insurer: <br/>Informed by a 2022 Data Breach
 
-健康保險公司網路事件應變計畫：借鏡 2022 年資料外洩事件
+受 APRA 監管健康保險公司的網路風險評估與事件應變計畫：借鏡 2022 年資料外洩事件
 
 <br/>
 
 ---------
 
 <h2>Outline｜專題簡介</h2>
+
+In short, this project turns Australian regulatory requirements into a plan that can be tested: every response time and tolerance level is tied to a regulation or a stated assumption, and the plan is tested against the sequence of a real breach.
+
+簡而言之，本專題將澳洲法規要求轉化為可測試的計畫：每個回應時間與容忍度都對應到法規或明確的假設，並以真實外洩事件的攻擊順序加以測試。
 
 This project assesses risk and develops a response plan for Coralbay Health, a fictional APRA-regulated Australian private health insurer that holds member health and claims data and relies on third-party IT service providers and a managed security provider. Using a fictional organisation allows the plan to define internal details such as roles, risk owners and control status without describing any real company.
 
@@ -147,15 +151,15 @@ OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
 * Defined three critical operations with tolerance levels for maximum disruption, maximum data loss and minimum service, <br/>each labelled as an assumption with its derivation.<br/>
 定義三項關鍵營運，並為最長中斷時間、最大資料損失與最低服務水準設定容忍度，<br/>每項皆標示為假設並附推算方式<br/>
 <br />
-* Registered the third-party IT provider and managed security provider as material service providers, <br/>and used the Code Spaces breach from GRC101 to test whether critical operations survive a provider failing within a day.<br/>
-將第三方 IT 服務商與委外資安服務商列為重大服務提供者，<br/>並以 GRC101 的 Code Spaces 事件檢驗服務商在一天內失效時，關鍵營運能否維持<br/>
+* Registered the third-party IT provider and managed security provider as material service providers, <br/>and used the Code Spaces breach from GRC101 to assess whether critical operations survive a provider failing within a day.<br/>
+將第三方 IT 服務商與委外資安服務商列為重大服務提供者，<br/>並以 GRC101 的 Code Spaces 事件評估服務商在一天內失效時，關鍵營運能否維持<br/>
 <br />
 <br />
 <b>Task 2-1: Complex Risks and Rating Basis<br/> (複雜風險與評分依據)</b><br/>
 <img src="截圖網址" height="80%" width="80%" alt="Complex Risks and Rating Basis"/>
 <br />
-* Identified six risks that could cause the plan to fail and recorded the basis for every likelihood and impact score, <br/>separating Coralbay's assumed control status from evidence alleged in the case reference.<br/>
-識別可能導致計畫失效的六項風險，並為每個可能性與衝擊分數記錄依據，<br/>區分 Coralbay 的假設控制狀態與個案參考中的指控證據<br/>
+* Identified seven risks that could cause the plan to fail, including a material service provider failure added for CPS 230, <br/>and recorded the basis for every score, separating Coralbay's assumed control status from evidence alleged in the case reference.<br/>
+識別可能導致計畫失效的七項風險，包括因應 CPS 230 新增的重大服務提供者失效，並為每個分數記錄依據，<br/>區分 Coralbay 的假設控制狀態與個案參考中的指控證據<br/>
 <br />
 * Scored likelihood and impact on 1-5 scales (High 15-25, Medium 8-14, Low 1-7); <br/>remote access without MFA scored highest at 25.<br/>
 可能性與衝擊皆採 1-5 等級評分 (高 15-25、中 8-14、低 1-7)；<br/>無需 MFA 即可遠端存取的風險分數最高，達 25 分<br/>
@@ -164,8 +168,8 @@ OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
 <b>Task 2-2: Solutions and Residual Risk<br/> (解決方案與殘餘風險)</b><br/>
 <img src="截圖網址" height="80%" width="80%" alt="Solutions and Residual Risk"/>
 <br />
-* Assigned a solution and owner to each risk and explained why each residual score changed or did not; <br/>no risk remains High, and extortion and publication stays Medium because it depends on extraction succeeding.<br/>
-為每項風險指定解決方案與負責人，並說明殘餘分數變動或不變的原因；<br/>已無高風險項目，勒索與資料公開維持中風險，因其取決於竊取是否成功<br/>
+* Assigned a solution and owner to each risk and explained why each residual score changed or did not; <br/>no risk remains High; extortion stays Medium because it depends on extraction succeeding, <br/>and provider failure stays Medium because Coralbay cannot control whether a provider fails.<br/>
+為每項風險指定解決方案與負責人，並說明殘餘分數變動或不變的原因；已無高風險項目，<br/>勒索維持中風險，因其取決於竊取是否成功；服務商失效維持中風險，因 Coralbay 無法控制服務商是否失效<br/>
 <br />
 <br />
 <b>Task 3-1: Tabletop Exercise, Main Branch<br/> (桌上演練：主分支)</b><br/>
@@ -242,9 +246,9 @@ OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
 
 <h2>Results｜專題結論</h2>
 
-This project produced an incident response plan for Coralbay Health covering purpose, severity levels, response phases, roles and six complex risks, and tested it with a two-branch tabletop exercise built from the public timeline of the Medibank breach. Every response time and risk score is labelled with its basis, so that regulatory deadlines, case evidence and assumptions can be told apart.
+This project produced an incident response plan for Coralbay Health covering purpose, severity levels, response phases, roles and seven complex risks, and tested it with a two-branch tabletop exercise built from the public timeline of the Medibank breach. Every response time and risk score is labelled with its basis, so that regulatory deadlines, case evidence and assumptions can be told apart.
 
-本專題為 Coralbay Health 制定事件應變計畫，涵蓋目的、嚴重度分級、應變階段、角色與六項複雜風險，並以 Medibank 外洩事件的公開時間軸設計兩條分支的桌上演練加以測試。每個回應時間與風險分數都標示了依據，可清楚區分法定期限、個案證據與假設。
+本專題為 Coralbay Health 制定事件應變計畫，涵蓋目的、嚴重度分級、應變階段、角色與七項複雜風險，並以 Medibank 外洩事件的公開時間軸設計兩條分支的桌上演練加以測試。每個回應時間與風險分數都標示了依據，可清楚區分法定期限、個案證據與假設。
 
 In the main branch, the plan contained the incident on the day of the first EDR alert, before bulk extraction began. This depended on alerts reaching a staffed queue with a one-hour triage target. The earlier opportunity at T-11 was missed because a provider's confirmation was accepted without independent checking, which became one of the two immediate remediation actions alongside phishing-resistant MFA.
 
@@ -253,6 +257,10 @@ In the main branch, the plan contained the incident on the day of the first EDR 
 The contingency branch showed the limits of any response plan. Once data had been extracted, the plan could still meet the ACSC, APRA and NDB deadlines and handle the extortion demand under an agreed policy, but it could not prevent publication. For Coralbay, the controls that matter most are the ones that act before extraction: MFA, owned alerts and egress monitoring.
 
 應變分支則顯示了任何應變計畫的極限。資料一旦遭竊取，計畫仍能符合 ACSC、APRA 與 NDB 期限，並依既定政策處理勒索要求，但無法阻止資料公開。對 Coralbay 而言，最關鍵的是在竊取發生前發揮作用的控制：MFA、有人負責的告警，以及外傳監控。
+
+The CPS 230 assessment found the same weak point as GRC101: all three critical operations depend on one IT provider. The data systems' 12-hour tolerance can only be met if backups sit outside that provider's reach, so provider failure is recorded as a Medium residual risk (P-07) with a named owner, and a provider-failure branch is planned for the next exercise.
+
+CPS 230 評估發現與 GRC101 相同的弱點：三項關鍵營運全部仰賴單一 IT 服務商。資料系統 12 小時的容忍度，只有在備份位於該服務商無法觸及之處時才能達成；因此服務商失效列為中度殘餘風險 (P-07) 並指定負責人，服務商失效分支則排入下一次演練。
 
 <br />
 <br />
@@ -276,6 +284,10 @@ Third-party access is part of an organisation's own attack surface. In the exerc
 The consequences of a breach continue long after recovery. Following the incident, APRA raised Medibank's capital requirement by $250 million and the OAIC began civil penalty proceedings. An incident response plan therefore needs to cover regulator engagement and evidence handling as well as the technical response.
 
 外洩事件的後果在系統復原後仍會持續。事件發生後，APRA 將 Medibank 的資本要求提高 2.5 億澳元，OAIC 也提起民事罰款訴訟。因此，事件應變計畫除了技術應變，也必須涵蓋與主管機關的溝通及證據處理。
+
+Incident response and operational resilience answer different questions. Notification deadlines measure how quickly Coralbay tells regulators; tolerance levels measure how long members can go without service. A plan can meet every deadline and still leave members unable to claim, so the two need to be planned and tested together.
+
+事件應變與營運韌性回答的是不同問題。通報期限衡量 Coralbay 多快告知主管機關，容忍度衡量會員可以多久沒有服務。一份計畫可能符合所有期限，卻仍讓會員無法理賠，因此兩者必須一併規劃與測試。
 
 <br />
 <br />
