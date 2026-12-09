@@ -1,6 +1,6 @@
-# Coralbay Health Cyber Incident Response Plan
+# Coralbay Health Cyber Incident Response <br/>and Operational Resilience Plan
 
-Coralbay Health 網路事件應變計畫
+Coralbay Health 網路事件應變與營運韌性計畫
 
 <br/>
 
@@ -385,6 +385,10 @@ Tolerance levels are approved by the Board and reviewed with this plan. A disrup
 
 容忍度由董事會核准，並隨本計畫一併審查。預期超過最長中斷時間一半的中斷，即啟動營運持續計畫 (假設：保留在超出容忍度前切換至最低服務水準的時間)。
 
+The order of the values is fixed before the hours. Data systems must recover before the operations that depend on them, and member enquiries before claims, because a member who cannot confirm cover may not be admitted to hospital. The exact hours are starting values set from member harm, not measured capacity; a business impact analysis with claim volumes and staff capacity would replace them, and any change must keep this order.
+
+容忍度先決定順序，再決定時數。資料系統必須早於仰賴它的營運復原；會員查詢必須早於理賠復原，因為無法確認保障範圍的會員可能無法住院。確切時數是依會員所受傷害訂出的初始值，而非實際量測的處理能力；之後應以包含理賠量與人力的業務衝擊分析取代，且任何調整都須維持這個順序。
+
 <b>Material Service Providers｜重大服務提供者</b>
 
 | Provider <br/>服務商 | Service <br/>服務內容 | Critical operations supported <br/>支援的關鍵營運 | Main risk <br/>主要風險 | Owner <br/>負責人 |
@@ -418,9 +422,9 @@ When a material service provider fails, the business continuity plan moves each 
 
 <b>What If: A Provider Fails Like Code Spaces｜假設情境：服務商像 Code Spaces 一樣失效</b>
 
-In 2014, Code Spaces lost its production data, backups and machine configurations within about twelve hours of an attacker gaining access to its AWS console ([GRC101](https://github.com/AlmostNeverDone/GRC101)). Code Spaces was not regulated by APRA and is used here only as a scenario. If Coralbay's IT provider failed in the same way, the data systems could stay within their 12-hour tolerance only if the independent backup sits outside the provider's reach; GRC101's central finding was that backups held in the same account as production are deleted with it. Claims could continue at their minimum service level through manual hospital claims. What remains is dependence on a single provider, which GRC101 kept as an accepted Medium residual risk with a named owner and quarterly review; Coralbay records it the same way.
+In 2014, Code Spaces lost its production data, backups and machine configurations within about twelve hours of an attacker gaining access to its AWS console ([GRC101](https://github.com/AlmostNeverDone/GRC101)). Code Spaces was not regulated by APRA and is used here only as a scenario. If Coralbay's IT provider failed in the same way, the data systems could stay within their 12-hour tolerance only if the independent backup sits outside the provider's reach; GRC101's central finding was that backups held in the same account as production are deleted with it. Claims could continue at their minimum service level through manual hospital claims. What remains is dependence on a single provider, which GRC101 kept as an accepted Medium residual risk with a named owner and quarterly review; Coralbay records it the same way, as risk P-07 in the risk assessment.
 
-2014 年，攻擊者取得 Code Spaces 的 AWS 主控台存取權後，約十二小時內刪除了其正式環境資料、備份與主機設定 (GRC101)。Code Spaces 不受 APRA 監管，此處僅作為情境參考。若 Coralbay 的 IT 服務商以相同方式失效，資料系統只有在獨立備份位於服務商無法觸及之處時，才能維持在 12 小時的容忍度內；GRC101 的核心發現正是：與正式環境存放於同一帳號的備份會隨之遭到刪除。理賠可透過人工處理住院理賠，維持最低服務水準。剩下的是對單一服務商的依賴；GRC101 將此列為已接受的中度殘餘風險，由具名負責人每季審查，Coralbay 也比照記錄。
+2014 年，攻擊者取得 Code Spaces 的 AWS 主控台存取權後，約十二小時內刪除了其正式環境資料、備份與主機設定 (GRC101)。Code Spaces 不受 APRA 監管，此處僅作為情境參考。若 Coralbay 的 IT 服務商以相同方式失效，資料系統只有在獨立備份位於服務商無法觸及之處時，才能維持在 12 小時的容忍度內；GRC101 的核心發現正是：與正式環境存放於同一帳號的備份會隨之遭到刪除。理賠可透過人工處理住院理賠，維持最低服務水準。剩下的是對單一服務商的依賴；GRC101 將此列為已接受的中度殘餘風險，由具名負責人每季審查，Coralbay 也比照記錄為風險評估中的 P-07。
 
 <br/>
 
