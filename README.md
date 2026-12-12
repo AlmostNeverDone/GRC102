@@ -8,9 +8,9 @@
 
 <h2>Outline｜專題簡介</h2>
 
-In short, this project turns Australian regulatory requirements into a plan that can be tested: every response time and tolerance level is tied to a regulation or a stated assumption, and the plan is tested against the sequence of a real breach.
+Could a response plan built on Australian regulatory requirements have stopped a breach like Medibank's? This project explores that question: every response time and tolerance level is tied to a regulation or a stated assumption, and the plan is worked through against the sequence of the real breach.
 
-簡而言之，本專題將澳洲法規要求轉化為可測試的計畫：每個回應時間與容忍度都對應到法規或明確的假設，並以真實外洩事件的攻擊順序加以測試。
+一份依澳洲法規要求建立的應變計畫，能否阻止像 Medibank 這樣的外洩事件？本專題即在探討這個問題：每個回應時間與容忍度都對應到法規或明確的假設，並對照真實外洩事件的攻擊順序逐步推演。
 
 This project assesses risk and develops a response plan for Coralbay Health, a fictional APRA-regulated Australian private health insurer that holds member health and claims data and relies on third-party IT service providers and a managed security provider. Using a fictional organisation allows the plan to define internal details such as roles, risk owners and control status without describing any real company.
 
@@ -277,9 +277,9 @@ Response times need a stated basis. Only the notification deadlines in this plan
 
 回應時間必須寫明依據。本計畫中只有通報期限來自法規，分級與圍堵時間都是 Coralbay 自行訂定的選擇，因此計畫記錄了每個時間的推算方式。計畫中沒有說明來源的數字，既無法向主管機關或稽核員說明，也無法在情況改變時合理調整。
 
-Third-party access is part of an organisation's own attack surface. In the exercise, the earliest chance to stop the intrusion depended on how a provider's answer was verified. Requirements for third-party administrators, such as managed devices, MFA, just-in-time privilege and out-of-band verification, need to be enforced by technical controls as well as written into contracts. Data-layer controls such as encryption and masking must pass the same test: can someone holding a privileged account get around them? In this case they cannot stop an attacker with top privilege, so they reduce what can be used, not whether data can be taken.
+Third-party access is part of an organisation's own attack surface. In the exercise, the earliest chance to stop the intrusion depended on how a provider's answer was verified. Requirements for third-party administrators, such as managed devices, MFA, just-in-time privilege ([SC305](https://github.com/AlmostNeverDone/SC305)) and out-of-band verification, need to be enforced by technical controls as well as written into contracts. Data-layer controls such as encryption and masking must pass the same test: can someone holding a privileged account get around them? In this case they cannot stop an attacker with top privilege, so they reduce what can be used, not whether data can be taken.
 
-第三方存取屬於組織本身攻擊面的一部分。在演練中，阻止入侵的最早機會取決於如何查證服務商的回覆。對第三方管理員的要求，例如受管理裝置、MFA、即時特權與帶外查證，除了寫入合約，也必須以技術控制強制執行。加密與遮罩等資料層控制也必須通過同一個檢驗：持有特權帳號的人能否繞過？在本案中，這些控制擋不住取得最高權限的攻擊者，因此它們降低的是遭竊資料的可用性，而不是資料能否被拿走。
+第三方存取屬於組織本身攻擊面的一部分。在演練中，阻止入侵的最早機會取決於如何查證服務商的回覆。對第三方管理員的要求，例如受管理裝置、MFA、即時特權 (SC305) 與帶外查證，除了寫入合約，也必須以技術控制強制執行。加密與遮罩等資料層控制也必須通過同一個檢驗：持有特權帳號的人能否繞過？在本案中，這些控制擋不住取得最高權限的攻擊者，因此它們降低的是遭竊資料的可用性，而不是資料能否被拿走。
 
 The consequences of a breach continue long after recovery. Following the incident, APRA raised Medibank's capital requirement by $250 million and the OAIC began civil penalty proceedings. An incident response plan therefore needs to cover regulator engagement and evidence handling as well as the technical response.
 
@@ -309,4 +309,6 @@ Incident response and operational resilience answer different questions. Notific
 * [OAIC] [Quick reference guide for responding to data breaches](https://www.oaic.gov.au/privacy/notifiable-data-breaches/quick-reference-guide-for-responding-to-data-breaches)<br/>
 * [NIST] [SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management](https://csrc.nist.gov/pubs/sp/800/61/r3/final)<br/>
 * [NIST] [The NIST Cybersecurity Framework (CSF) 2.0](https://doi.org/10.6028/NIST.CSWP.29)<br/>
+* [Related Project] [GRC101 Post-Incident Cloud Risk Register: Lessons Learned from the Code Spaces Breach](https://github.com/AlmostNeverDone/GRC101)<br/>
+* [Related Project] [SC305 Microsoft Entra ID Privileged Access Governance: PIM, Just-in-Time Access, and Access Reviews](https://github.com/AlmostNeverDone/SC305)<br/>
 <br/>
