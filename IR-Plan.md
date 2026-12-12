@@ -10,12 +10,13 @@ Coralbay Health 網路事件應變與營運韌性計畫
 
 | Item <br/>項目 | Detail <br/>內容 |
 | --- | --- |
-| Version <br/>版本 | 1.0 |
+| Version <br/>版本 | 1.1 |
 | Owner <br/>負責人 | CIO <br/>資訊長 |
 | Approved by <br/>核准人 | CEO <br/>執行長 |
 | Review cycle <br/>審查週期 | Every year, and after every P1 incident or exercise <br/>每年一次，以及每次 P1 事件或演練後 |
 | Classification <br/>機密等級 | Internal <br/>內部使用 |
 | Framework <br/>框架 | [ISO/IEC 27035-1:2023](https://www.iso.org/standard/78973.html), cross-referenced to [NIST SP 800-61 Rev. 3](https://doi.org/10.6028/NIST.SP.800-61r3) and [NIST CSF 2.0](https://doi.org/10.6028/NIST.CSWP.29) <br/>ISO/IEC 27035-1:2023，並對照 NIST SP 800-61 Rev. 3 與 NIST CSF 2.0 |
+| Regulatory basis <br/>法規依據 | [APRA CPS 234](https://www.apra.gov.au/standards/cps-234), [APRA CPS 230](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf), [Privacy Act 1988](https://www.legislation.gov.au/C2004A03712/latest/text) (NDB scheme), [SOCI Act 2018](https://www.legislation.gov.au/C2018A00029/latest/text) Part 2B, [Cyber Security Act 2024](https://www.legislation.gov.au/C2024A00098/latest/text) Part 3 <br/>APRA CPS 234、APRA CPS 230、1988 年隱私法 (NDB 制度)、2018 年 SOCI 法第 2B 部、2024 年網路安全法第 3 部 |
 
 <br/>
 
@@ -49,9 +50,9 @@ Coralbay Health 網路事件應變與營運韌性計畫
 
 <h2 id="s1">1. Purpose｜目的</h2>
 
-This plan sets out how Coralbay limits harm to members and restores normal operations when an information security incident occurs, while meeting its obligations under APRA [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) and the [Notifiable Data Breaches (NDB) scheme](https://www.oaic.gov.au/privacy/notifiable-data-breaches) in the [Privacy Act 1988](https://www.legislation.gov.au/C2004A03712/latest/text). Because Coralbay's systems are critical infrastructure assets, the plan also meets the cyber incident reporting duty in Part 2B of the [Security of Critical Infrastructure Act 2018](https://www.legislation.gov.au/C2018A00029/latest/text) (SOCI Act) and the ransomware payment reporting duty in Part 3 of the [Cyber Security Act 2024](https://www.legislation.gov.au/C2024A00098/latest/text).
+This plan sets out how Coralbay limits harm to members and restores normal operations when an information security incident occurs, while meeting its obligations under APRA [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) and the [Notifiable Data Breaches (NDB) scheme](https://www.oaic.gov.au/privacy/notifiable-data-breaches) in the [Privacy Act 1988](https://www.legislation.gov.au/C2004A03712/latest/text). Because Coralbay's systems are critical infrastructure assets, the plan also meets the cyber incident reporting duty in Part 2B of the [Security of Critical Infrastructure Act 2018](https://www.legislation.gov.au/C2018A00029/latest/text) (SOCI Act) and the ransomware payment reporting duty in Part 3 of the [Cyber Security Act 2024](https://www.legislation.gov.au/C2024A00098/latest/text). Section 17 extends the plan to disruptions that are not security incidents, such as the failure of a material service provider, as required by APRA [Prudential Standard CPS 230](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf).
 
-本計畫說明 Coralbay 發生資訊安全事件時，如何降低對會員的傷害並恢復正常營運，同時履行 APRA 審慎標準 CPS 234 與《1988 年隱私法》資料外洩通報 (NDB) 制度的義務。由於 Coralbay 的系統屬於關鍵基礎設施資產，本計畫亦履行《2018 年關鍵基礎設施安全法》(SOCI 法) 第 2B 部的網路事件通報義務，以及《2024 年網路安全法》第 3 部的勒索贖金支付通報義務。
+本計畫說明 Coralbay 發生資訊安全事件時，如何降低對會員的傷害並恢復正常營運，同時履行 APRA 審慎標準 CPS 234 與《1988 年隱私法》資料外洩通報 (NDB) 制度的義務。由於 Coralbay 的系統屬於關鍵基礎設施資產，本計畫亦履行《2018 年關鍵基礎設施安全法》(SOCI 法) 第 2B 部的網路事件通報義務，以及《2024 年網路安全法》第 3 部的勒索贖金支付通報義務。第 17 節依 APRA 審慎標準 CPS 230，將本計畫延伸至非資安事件造成的中斷，例如重大服務提供者失效。
 
 <br/>
 
@@ -73,6 +74,10 @@ The primary objective is to contain a P1 incident before data can be extracted a
 
 首要目標是在資料遭大規模竊取之前完成 P1 事件的圍堵。阻止所有入侵並不實際，縮短攻擊者持有存取權的時間才是可行目標。資料一旦遭竊，計畫只能減輕傷害而無法挽回，因此應變設計必須在那之前發揮作用。
 
+The second objective is to keep claims processing and member services within their tolerance levels (Section 17) during any disruption, including one caused by a service provider rather than an attacker.
+
+第二個目標是在任何中斷期間 (包括由服務商而非攻擊者造成的中斷)，將理賠處理與會員服務維持在容忍度內 (第 17 節)。
+
 <br/>
 
 ---------
@@ -81,10 +86,10 @@ The primary objective is to contain a P1 incident before data can be extracted a
 
 | ISO/IEC 27035-1 Phase <br/>ISO/IEC 27035-1 階段 | Plan Section <br/>計畫章節 | NIST CSF 2.0 Function <br/>NIST CSF 2.0 功能 |
 | --- | --- | --- |
-| Plan and prepare <br/>規劃與準備 | 5-8, 17 | Govern, Identify, Protect <br/>治理、識別、保護 |
+| Plan and prepare <br/>規劃與準備 | 5-8, 17-18 | Govern, Identify, Protect <br/>治理、識別、保護 |
 | Detect and report <br/>偵測與通報 | 9 | Detect <br/>偵測 |
 | Assess and decide <br/>評估與決策 | 10 | Detect, Respond <br/>偵測、回應 |
-| Respond <br/>回應 | 11-14 | Respond, Recover <br/>回應、復原 |
+| Respond <br/>回應 | 11-14; business continuity in 17 <br/>11-14；營運持續見第 17 節 | Respond, Recover <br/>回應、復原 |
 | Learn lessons <br/>經驗學習 | 15-16 | Identify (Improvement) <br/>識別 (改善) |
 
 <br/>
@@ -95,7 +100,7 @@ The primary objective is to contain a P1 incident before data can be extracted a
 
 | Level <br/>等級 | Definition <br/>定義 | Triage <br/>分級時限 | Containment <br/>圍堵時限 | Escalation <br/>升級對象 |
 | --- | --- | --- | --- | --- |
-| P1 <br/>Critical <br/>重大 | Confirmed or likely compromise of privileged access to systems holding member data; active data extraction; extortion <br/>確認或可能遭入侵的特權存取，且涉及存放會員資料的系統；正在進行的資料竊取；勒索 | 1 hour <br/>1 小時 | 4 hours <br/>4 小時 | CIO immediately; CEO and Privacy & Legal within 2 hours <br/>立即通知資訊長；2 小時內通知執行長與隱私與法務 |
+| P1 <br/>Critical <br/>重大 | Confirmed or likely compromise of privileged access to systems holding member data; active data extraction; extortion; a disruption expected to take a critical operation outside its tolerance level (Section 17) <br/>確認或可能遭入侵的特權存取，且涉及存放會員資料的系統；正在進行的資料竊取；勒索；預期將使關鍵營運超出容忍度的中斷 (第 17 節) | 1 hour <br/>1 小時 | 4 hours <br/>4 小時 | CIO immediately; CEO and Privacy & Legal within 2 hours <br/>立即通知資訊長；2 小時內通知執行長與隱私與法務 |
 | P2 <br/>High <br/>高 | Suspicious privileged or remote access not yet confirmed <br/>尚未確認的可疑特權或遠端存取 | 4 hours <br/>4 小時 | 24 hours <br/>24 小時 | IR Lead and CIO <br/>事件應變負責人與資訊長 |
 | P3 <br/>Medium <br/>中 | Single anomalous event with no evidence of access to member data <br/>單一異常事件，且無存取會員資料的跡象 | 1 business day <br/>1 個工作天 | 3 business days <br/>3 個工作天 | IR Lead; Third-Party Manager if a provider account is involved <br/>事件應變負責人；涉及服務商帳號時通知第三方管理窗口 |
 | P4 <br/>Low <br/>低 | Blocked attempt or policy breach with no impact <br/>已阻擋的嘗試或無影響的政策違規 | 3 business days <br/>3 個工作天 | Not required <br/>無須圍堵 | Handled as a service request <br/>以服務請求處理 |
@@ -122,8 +127,8 @@ Severity can be raised at any time as evidence changes. Severity sets the respon
 * IT Operations: carries out containment, eradication and recovery<br/>
 資訊維運：執行圍堵、根除與復原
 
-* Privacy & Legal: assesses notification obligations and liaises with APRA, the OAIC and law enforcement<br/>
-隱私與法務：評估通報義務，並與 APRA、OAIC 及執法機關聯繫
+* Privacy & Legal: assesses notification obligations and liaises with APRA, the OAIC, ASD's ACSC and law enforcement<br/>
+隱私與法務：評估通報義務，並與 APRA、OAIC、ASD 轄下 ACSC 及執法機關聯繫
 
 * Communications: prepares messages to members, investors and media<br/>
 公關溝通：準備對會員、投資人與媒體的訊息
@@ -153,12 +158,12 @@ R = 執行者，A = 負責核定的唯一角色，C = 諮詢對象，I = 知會�
 
 | Audience <br/>對象 | Content <br/>內容 | Trigger and Cadence <br/>時機與頻率 | Owner <br/>負責人 |
 | --- | --- | --- | --- |
-| CEO and Board <br/>執行長與董事會 | Known impact, open questions, containment status and decisions needed <br/>已知影響、待釐清事項、圍堵狀態與待決事項 | At P1 declaration, then every 2 hours until contained; daily after <br/>宣告 P1 時，之後圍堵前每 2 小時一次；其後每日一次 | CIO <br/>資訊長 |
+| CEO and Board <br/>執行長與董事會 | Known impact, open questions, containment status and decisions needed <br/>已知影響、待釐清事項、圍堵狀態與待決事項 | At P1 declaration, then every 2 hours until contained; daily after. Any failure to meet a tolerance level is reported with a remediation plan ([CPS 230, paragraph 40](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)) <br/>宣告 P1 時，之後圍堵前每 2 小時一次；其後每日一次。未達容忍度時，須連同改善計畫一併報告 (CPS 230 第 40 段) | CIO <br/>資訊長 |
 | Technology and business owners <br/>技術與業務負責人 | Affected services, approved actions, change freeze, workarounds <br/>受影響服務、核准行動、變更凍結、替代作業 | At activation and at each scope change <br/>啟動時及每次範圍變動時 | IR Lead <br/>事件應變負責人 |
 | Privacy & Legal <br/>隱私與法務 | Data types, affected people, awareness time, evidence held <br/>資料類型、受影響對象、知悉時間、已保全證據 | Immediately when member or health data may be involved <br/>可能涉及會員或健康資料時立即通知 | IR Lead <br/>事件應變負責人 |
-| APRA | Material information security incident notice <br/>重大資訊安全事件通報 | Within 72 hours of awareness ([CPS 234](https://www.apra.gov.au/standards/cps-234)); within 24 hours of a critical operation going outside tolerance ([CPS 230, paragraph 41](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)) <br/>知悉後 72 小時內 (CPS 234)；關鍵營運中斷超出容忍度後 24 小時內 (CPS 230 第 41 段) | Privacy & Legal <br/>隱私與法務 |
+| APRA | Material information security incident notice; operational risk incident and tolerance breach notices <br/>重大資訊安全事件通報；作業風險事件與超出容忍度通報 | Within 72 hours of awareness ([CPS 234](https://www.apra.gov.au/standards/cps-234)); within 72 hours of awareness for a material operational risk incident not already reported under CPS 234 ([CPS 230, paragraph 32](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)); within 24 hours of a critical operation going outside tolerance ([CPS 230, paragraph 41](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)) <br/>知悉後 72 小時內 (CPS 234)；未依 CPS 234 通報的重大作業風險事件，知悉後 72 小時內 (CPS 230 第 32 段)；關鍵營運中斷超出容忍度後 24 小時內 (CPS 230 第 41 段) | Privacy & Legal <br/>隱私與法務 |
 | OAIC and affected members <br/>OAIC 與受影響會員 | Eligible data breach statement and steps members can take <br/>應通報資料外洩聲明與會員可採取的措施 | As soon as practicable after reasonable grounds are reached <br/>有合理理由相信後儘速通知 | Privacy & Legal; Communications <br/>隱私與法務；公關溝通 |
-| [ASD's ACSC](https://www.cyber.gov.au/report-a-cyber-security-incident) <br/>ASD 轄下 ACSC | SOCI cyber security incident report; ransomware payment report if a payment is made <br/>SOCI 網路安全事件通報；如有支付贖金則提交贖金支付通報 | Within 12 hours of awareness for a significant impact on availability, otherwise within 72 hours ([SOCI Act ss 30BC-30BD](https://www.legislation.gov.au/C2018A00029/latest/text)); within 72 hours of any payment ([Cyber Security Act 2024, Part 3](https://www.legislation.gov.au/C2024A00098/latest/text)) <br/>對可用性造成重大衝擊者於知悉後 12 小時內，其他於 72 小時內；支付贖金後 72 小時內 | Privacy & Legal <br/>隱私與法務 |
+| [ASD's ACSC](https://www.cyber.gov.au/report-a-cyber-security-incident) <br/>ASD 轄下 ACSC | SOCI cyber security incident report; ransomware payment report if a payment is made <br/>SOCI 網路安全事件通報；如有支付贖金則提交贖金支付通報 | Within 12 hours of awareness for a significant impact on availability, otherwise within 72 hours ([SOCI Act ss 30BC-30BD](https://www.legislation.gov.au/C2018A00029/latest/text)); within 72 hours of a payment or of becoming aware of it ([Cyber Security Act 2024, Part 3](https://www.legislation.gov.au/C2024A00098/latest/text)) <br/>對可用性造成重大衝擊者於知悉後 12 小時內，其他於 72 小時內；支付贖金或知悉支付後 72 小時內 | Privacy & Legal <br/>隱私與法務 |
 | AFP | Extortion contact, indicators, preserved evidence <br/>勒索聯繫、入侵指標、已保全證據 | On extortion contact or confirmed criminal activity <br/>收到勒索聯繫或確認犯罪活動時 | Privacy & Legal <br/>隱私與法務 |
 | Third-party providers <br/>第三方服務商 | Access suspension, evidence requests and deadlines <br/>存取暫停、證據要求與期限 | When a provider account or system is involved <br/>涉及服務商帳號或系統時 | Third-Party Manager <br/>第三方管理窗口 |
 | Media and investors <br/>媒體與投資人 | Approved statements only; no speculation or investigative detail <br/>僅限核准的聲明；不臆測、不揭露調查細節 | When disclosure is required or the incident becomes public <br/>須公開揭露或事件已公開時 | Communications; CEO <br/>公關溝通；執行長 |
@@ -215,9 +220,9 @@ EDR、SIEM 與身分告警送入依第 5 節分級時限處理的值班佇列，
 
 <h2 id="s10">10. Assess and Decide｜評估與決策</h2>
 
-The IR Lead decides whether an event is an incident, sets its severity and, for P1 and P2, declares the incident with the CIO. The declaration time is recorded because it starts the SOCI, APRA and NDB clocks. Every decision record separates what is confirmed, what is assumed and what is still unknown.
+The IR Lead decides whether an event is an incident, sets its severity and, for P1 and P2, declares the incident with the CIO. Two times are recorded: the awareness time, when Coralbay first had information that an incident may have occurred, and the declaration time. The SOCI, APRA and CPS 230 deadlines run from awareness, and the NDB assessment period from when a breach is first suspected, so a late declaration does not extend any deadline. Every decision record separates what is confirmed, what is assumed and what is still unknown.
 
-事件應變負責人判定事件是否構成資安事件並設定嚴重度；P1 與 P2 事件則與資訊長共同宣告。宣告時間必須記錄，因為它啟動 SOCI、APRA 與 NDB 的計時。每份決策紀錄都要區分已確認、假設與仍未知的事項。
+事件應變負責人判定事件是否構成資安事件並設定嚴重度；P1 與 P2 事件則與資訊長共同宣告。須記錄兩個時間：知悉時間 (Coralbay 首次取得可能發生事件的資訊) 與宣告時間。SOCI、APRA 與 CPS 230 的期限從知悉起算，NDB 評估期限則從首次懷疑發生外洩起算，因此延後宣告並不會延長任何期限。每份決策紀錄都要區分已確認、假設與仍未知的事項。
 
 <br/>
 
@@ -265,9 +270,9 @@ Systems are not restored while attacker access may remain.
 
 <h2 id="s13">13. Recover｜復原</h2>
 
-Systems are restored from clean images within the recovery time objectives set by the business impact analysis. Recovery is accepted only when all of the following are met:
+Systems are restored from clean images within the tolerance levels for maximum disruption and data loss in Section 17. Recovery is accepted only when all of the following are met:
 
-系統須於業務衝擊分析訂定的復原時間目標 (RTO) 內，以乾淨映像還原。只有在下列條件全部符合時，復原才算完成：
+系統須於第 17 節所訂最長中斷時間與最大資料損失的容忍度內，以乾淨映像還原。只有在下列條件全部符合時，復原才算完成：
 
 * Trusted source: images, configuration and admin accounts used for the restore are verified clean<br/>
 可信來源：還原所用的映像、組態與管理帳號皆確認乾淨
@@ -300,8 +305,11 @@ ASD 轄下 ACSC：網路安全事件若對關鍵資產的可用性造成重大�
 * APRA: notify a material information security incident within 72 hours of becoming aware of it ([CPS 234, paragraph 35](https://www.apra.gov.au/standards/cps-234))<br/>
 APRA：知悉重大資訊安全事件後 72 小時內通報 (CPS 234 第 35 段)
 
-* APRA (operational risk): notify within 24 hours of a disruption to a critical operation going outside its tolerance level, covering the disruption, actions taken, likely impact and expected recovery time ([CPS 230, paragraph 41](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf))<br/>
-APRA (營運風險)：關鍵營運中斷超出容忍度後 24 小時內通報，內容須包括中斷情形、已採取行動、可能影響與預計復原時間 (CPS 230 第 41 段)
+* APRA (operational risk incident): notify within 72 hours of becoming aware of an operational risk incident likely to have a material financial impact or a material impact on critical operations, such as a provider outage; an incident already reported under CPS 234 is not reported again ([CPS 230, paragraph 32 and footnote 11](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf))<br/>
+APRA (作業風險事件)：知悉可能造成重大財務影響或重大影響關鍵營運的作業風險事件 (例如服務商中斷) 後 72 小時內通報；已依 CPS 234 通報的事件不需重複通報 (CPS 230 第 32 段及註腳 11)
+
+* APRA (tolerance breach): notify within 24 hours after a disruption to a critical operation has gone outside its tolerance level, covering the disruption, actions taken, likely impact and expected recovery time; an expected breach activates the business continuity plan instead (Section 17) ([CPS 230, paragraph 41](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf))<br/>
+APRA (超出容忍度)：關鍵營運中斷已超出容忍度後 24 小時內通報，內容須包括中斷情形、已採取行動、可能影響與預計復原時間；僅預期超出時則啟動營運持續計畫 (第 17 節) (CPS 230 第 41 段)
 
 * NDB scheme: if an eligible data breach is suspected, complete an assessment within 30 days ([Privacy Act 1988, s 26WH](https://www.legislation.gov.au/C2004A03712/latest/text))<br/>
 NDB 制度：懷疑發生應通報資料外洩時，須於 30 天內完成評估 (1988 年隱私法第 26WH 條)
@@ -351,9 +359,9 @@ A post-incident review is held within 10 business days of closure. It identifies
 
 <h2 id="s16">16. Testing and Maintenance｜測試與維護</h2>
 
-The plan is tested by tabletop exercise twice a year and reviewed every year and after every P1 incident or exercise. Each exercise tests both a path where the response succeeds and a path where it fails, so that notification, extortion and member support steps are also exercised.
+The plan is tested by tabletop exercise twice a year and reviewed every year and after every P1 incident or exercise. Each exercise tests both a path where the response succeeds and a path where it fails, so that notification, extortion and member support steps are also exercised. One exercise each year is also the annual business continuity exercise required by [CPS 230, paragraphs 42-43](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf): it covers all critical operations and includes a material service provider failure (Section 17).
 
-本計畫每半年以桌上演練測試一次，並每年及每次 P1 事件或演練後審查。每次演練都同時測試應變成功與失敗的路徑，讓通報、勒索應變與會員支援步驟也能經過演練。
+本計畫每半年以桌上演練測試一次，並每年及每次 P1 事件或演練後審查。每次演練都同時測試應變成功與失敗的路徑，讓通報、勒索應變與會員支援步驟也能經過演練。每年其中一次演練同時作為 CPS 230 第 42 至 43 段要求的年度營運持續演練：涵蓋所有關鍵營運，並包括重大服務提供者失效情境 (第 17 節)。
 
 <br/>
 
@@ -369,9 +377,9 @@ APRA 審慎標準 CPS 230 要求 Coralbay 識別關鍵營運、設定中斷容�
 
 | Operation <br/>營運 | Material adverse impact if disrupted <br/>中斷時對會員的重大不利影響 | Basis <br/>依據 |
 | --- | --- | --- |
-| Claims processing <br/>理賠處理 | Members cannot receive hospital, medical or extras benefits, and costs fall on them at the point of care <br/>會員無法取得住院、醫療或附加險給付，費用於就醫當下轉嫁至會員 | Regulatory: minimum critical operation for insurers ([CPS 230, paragraph 35](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)) <br/>法規要求：保險業者的最低關鍵營運 (CPS 230 第 35 段) |
-| Member enquiries and services <br/>會員查詢與服務 | Members cannot confirm cover before treatment, update details or get support after a breach <br/>會員無法在就醫前確認保障範圍、更新資料，或在外洩後取得支援 | Regulatory: customer enquiries apply to all entities (paragraph 35) <br/>法規要求：客戶查詢適用於所有機構 (第 35 段) |
-| Member and claims data systems <br/>會員與理賠資料系統 | Both operations above stop if these records are unavailable, lost or corrupted <br/>上述兩項營運在紀錄無法使用、遺失或毀損時都會停擺 | Regulatory: systems supporting critical operations (paragraph 35) <br/>法規要求：支援關鍵營運的系統 (第 35 段) |
+| Claims processing <br/>理賠處理 | Members cannot receive hospital, medical or extras benefits, and costs fall on them at the point of care <br/>會員無法取得住院、醫療或附加險給付，費用於就醫當下轉嫁至會員 | Regulatory: minimum critical operation for insurers ([CPS 230, paragraph 35(b)](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)) <br/>法規要求：保險業者的最低關鍵營運 (CPS 230 第 35(b) 段) |
+| Member enquiries and services <br/>會員查詢與服務 | Members cannot confirm cover before treatment, update details or get support after a breach <br/>會員無法在就醫前確認保障範圍、更新資料，或在外洩後取得支援 | Regulatory: customer enquiries apply to all entities (paragraph 35(d)) <br/>法規要求：客戶查詢適用於所有機構 (第 35(d) 段) |
+| Member and claims data systems <br/>會員與理賠資料系統 | Both operations above stop if these records are unavailable, lost or corrupted <br/>上述兩項營運在紀錄無法使用、遺失或毀損時都會停擺 | Regulatory: systems and infrastructure supporting critical operations (paragraph 35(d)) <br/>法規要求：支援關鍵營運的系統與基礎架構 (第 35(d) 段) |
 
 <b>Tolerance Levels｜容忍度</b>
 
@@ -381,9 +389,9 @@ APRA 審慎標準 CPS 230 要求 Coralbay 識別關鍵營運、設定中斷容�
 | Member enquiries and services <br/>會員查詢與服務 | 24 hours <br/>24 小時 | 1 hour <br/>1 小時 | Contact centre answers cover queries from read-only records; breach support line staffed <br/>客服中心以唯讀紀錄回覆保障查詢；外洩支援專線有人值守 | Assumption <br/>假設 | Members must be able to confirm hospital cover before admission, which cannot wait beyond a day <br/>會員須能在住院前確認保障範圍，無法等待超過一天 |
 | Member and claims data systems <br/>會員與理賠資料系統 | 12 hours <br/>12 小時 | 15 minutes <br/>15 分鐘 | Read-only access to member records from the independent backup <br/>透過獨立備份唯讀存取會員紀錄 | Assumption <br/>假設 | Must recover before the operations it supports (24 and 48 hours), and lose less data than they can tolerate <br/>必須早於其支援的營運 (24 與 48 小時) 復原，且資料損失須小於這些營運的容忍度 |
 
-Tolerance levels are approved by the Board and reviewed with this plan. A disruption expected to exceed half of a maximum disruption period activates the business continuity plan (assumption: leaves time to switch to minimum service before tolerance is breached).
+Tolerance levels are approved by the Board ([CPS 230, paragraph 21(b)](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)) and reviewed with this plan; any failure to meet them is reported to the Board with a remediation plan (paragraph 40). A disruption expected to exceed half of a maximum disruption period activates the business continuity plan (assumption: leaves time to switch to minimum service before tolerance is breached).
 
-容忍度由董事會核准，並隨本計畫一併審查。預期超過最長中斷時間一半的中斷，即啟動營運持續計畫 (假設：保留在超出容忍度前切換至最低服務水準的時間)。
+容忍度由董事會核准 (CPS 230 第 21(b) 段)，並隨本計畫一併審查；未達容忍度時，須連同改善計畫向董事會報告 (第 40 段)。預期超過最長中斷時間一半的中斷，即啟動營運持續計畫 (假設：保留在超出容忍度前切換至最低服務水準的時間)。
 
 The order of the values is fixed before the hours. Data systems must recover before the operations that depend on them, and member enquiries before claims, because a member who cannot confirm cover may not be admitted to hospital. The exact hours are starting values set from member harm, not measured capacity; a business impact analysis with claim volumes and staff capacity would replace them, and any change must keep this order.
 
@@ -402,8 +410,8 @@ Both are material because Coralbay relies on them for critical operations, and c
 
 <b>Service Provider Requirements｜服務商管理要求</b>
 
-* Formal agreement: a legally binding agreement covering service levels, sub-contracting, incident notification, APRA access and termination rights ([CPS 230, paragraph 53](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf))<br/>
-正式協議：具法律約束力的協議，涵蓋服務水準、轉包、事件通報、APRA 存取權與終止權 (CPS 230 第 53 段)
+* Formal agreement: a legally binding agreement covering service levels, data ownership and control, audit access, notice of sub-contracting, termination rights and APRA access ([CPS 230, paragraphs 53-54](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)); Coralbay also requires providers to report security incidents to it promptly (Coralbay requirement, not listed in paragraph 53)<br/>
+正式協議：具法律約束力的協議，涵蓋服務水準、資料所有權與控制、稽核權、轉包通報、終止權與 APRA 存取權 (CPS 230 第 53 至 54 段)；Coralbay 另要求服務商及時通報資安事件 (Coralbay 自訂要求，未列於第 53 段)
 
 * Ongoing monitoring: senior management receives reporting on performance against service levels, control effectiveness and compliance with the agreement ([paragraph 59](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)); missed escalation times are reported monthly (Section 9)<br/>
 持續監控：高階管理層定期收到服務水準達成情形、控制有效性與協議遵循情形的報告 (第 59 段)；逾時未升級的告警每月提報 (第 9 節)
@@ -411,14 +419,17 @@ Both are material because Coralbay relies on them for critical operations, and c
 * Exit and substitution: each provider has an exit plan with a pre-assessed alternative, and credentials and runbooks that can be handed over ([paragraph 55](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf) requires an orderly exit to be possible)<br/>
 退場與替代：每家服務商皆有退場計畫，包含預先評估的替代方案，以及可移交的憑證與作業手冊 (第 55 段要求須能有序退場)
 
+* APRA notices: the register of material service providers is submitted to APRA every year ([paragraph 50](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)), and APRA is notified within 20 business days after entering into or materially changing an agreement that supports a critical operation ([paragraph 60(a)](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf))<br/>
+APRA 通報：每年向 APRA 提交重大服務提供者登錄表 (第 50 段)；簽訂或重大變更支援關鍵營運的服務合約後，20 個工作天內通報 APRA (第 60(a) 段)
+
 * Independent backups: member and claims data is copied to a separate account under credentials that neither provider can use to change or delete it (Coralbay control informed by GRC101, not a specific CPS 230 requirement)<br/>
 獨立備份：會員與理賠資料備份至獨立帳號，且兩家服務商的憑證皆無法修改或刪除 (Coralbay 參考 GRC101 訂定的控制，並非 CPS 230 的具體要求)
 
 <b>Link to Business Continuity｜與營運持續的連結</b>
 
-When a material service provider fails, the business continuity plan moves each critical operation to its minimum service level, restores the data systems from the independent backup and starts the exit plan for that provider. If an operation is expected to go outside tolerance, APRA is notified within 24 hours (Section 14). The plan is tested every year with severe but plausible scenarios that include a material service provider failure ([CPS 230, paragraph 43](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)). The contingency branch of the tabletop exercise already tests member support after data is lost; a provider-failure branch is added to the next annual exercise.
+When a material service provider fails, the business continuity plan moves each critical operation to its minimum service level, restores the data systems from the independent backup and starts the exit plan for that provider. A provider failure likely to have a material impact on critical operations is notified to APRA within 72 hours of awareness ([CPS 230, paragraph 32](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)), even before any tolerance is breached; if an operation does go outside tolerance, APRA is notified within 24 hours ([paragraph 41](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)) (Section 14). The plan is tested in an annual business continuity exercise that covers all critical operations and includes severe but plausible scenarios such as a material service provider failure ([paragraphs 42-43](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)). The contingency branch of the tabletop exercise already tests member support after data is lost; a provider-failure branch is added to the next annual exercise.
 
-重大服務提供者失效時，營運持續計畫將每項關鍵營運切換至最低服務水準，從獨立備份還原資料系統，並啟動該服務商的退場計畫。若預期營運將超出容忍度，須於 24 小時內通報 APRA (第 14 節)。本計畫每年以嚴重但可能發生的情境測試，情境須包括重大服務提供者失效 (CPS 230 第 43 段)。桌上演練的應變分支已測試資料遭竊後的會員支援；服務商失效分支則納入下一次年度演練。
+重大服務提供者失效時，營運持續計畫將每項關鍵營運切換至最低服務水準，從獨立備份還原資料系統，並啟動該服務商的退場計畫。可能重大影響關鍵營運的服務商失效，即使尚未超出容忍度，也須於知悉後 72 小時內通報 APRA (CPS 230 第 32 段)；營運一旦超出容忍度，須於 24 小時內通報 APRA (第 41 段) (第 14 節)。本計畫每年以涵蓋所有關鍵營運的營運持續演練測試，並包括嚴重但可能發生的情境，例如重大服務提供者失效 (第 42 至 43 段)。桌上演練的應變分支已測試資料遭竊後的會員支援；服務商失效分支則納入下一次年度演練。
 
 <b>What If: A Provider Fails Like Code Spaces｜假設情境：服務商像 Code Spaces 一樣失效</b>
 
@@ -436,8 +447,9 @@ In 2014, Code Spaces lost its production data, backups and machine configuration
 | --- | --- | --- |
 | ACSC report within 12 or 72 hours <br/>12 或 72 小時內通報 ACSC | Regulatory <br/>法規要求 | [SOCI Act ss 30BC-30BD](https://www.legislation.gov.au/C2018A00029/latest/text); applies because Coralbay's total assets are assumed to exceed AUD 500 million <br/>SOCI 法第 30BC 至 30BD 條；因假設 Coralbay 總資產超過 5 億澳幣而適用 |
 | Ransomware payment report within 72 hours <br/>72 小時內提交贖金支付通報 | Regulatory <br/>法規要求 | [Cyber Security Act 2024, Part 3](https://www.legislation.gov.au/C2024A00098/latest/text) <br/>2024 年網路安全法第 3 部 |
+| APRA notice within 72 hours of a material operational risk incident <br/>重大作業風險事件 72 小時內通報 APRA | Regulatory <br/>法規要求 | [CPS 230, paragraph 32](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf) <br/>CPS 230 第 32 段 |
 | APRA notice within 24 hours of a tolerance breach <br/>超出容忍度後 24 小時內通報 APRA | Regulatory <br/>法規要求 | [CPS 230, paragraph 41](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf) <br/>CPS 230 第 41 段 |
-| Critical operation tolerance levels <br/>關鍵營運容忍度 | Assumption <br/>假設 | Derivation recorded in Section 17 <br/>推算方式記錄於第 17 節 |
+| Critical operation tolerance levels, used as recovery targets in Section 13 <br/>關鍵營運容忍度 (第 13 節的復原目標) | Assumption <br/>假設 | Derivation recorded in Section 17; a business impact analysis would replace the hours <br/>推算方式記錄於第 17 節；時數之後應以業務衝擊分析取代 |
 | APRA notice within 72 hours <br/>72 小時內通報 APRA | Regulatory <br/>法規要求 | [CPS 234, paragraph 35](https://www.apra.gov.au/standards/cps-234) <br/>CPS 234 第 35 段 |
 | NDB assessment within 30 days <br/>30 天內完成 NDB 評估 | Regulatory <br/>法規要求 | [Privacy Act 1988, s 26WH](https://www.legislation.gov.au/C2004A03712/latest/text) <br/>1988 年隱私法第 26WH 條 |
 | P1 triage 1 hour, containment 4 hours <br/>P1 分級 1 小時、圍堵 4 小時 | Assumption <br/>假設 | Containment must finish well inside the APRA window and before extraction at scale; in the case reference, bulk extraction began about one day after the first EDR alerts (alleged) <br/>圍堵須遠早於 APRA 期限完成，並早於大規模竊取；個案參考中大量竊取約於首批 EDR 告警後一天開始 (指控) |
@@ -446,7 +458,6 @@ In 2014, Code Spaces lost its production data, backups and machine configuration
 | Board updates every 2 hours during P1 <br/>P1 期間每 2 小時向董事會更新 | Assumption <br/>假設 | Aligned with the P1 containment window so the Board sees each containment decision <br/>配合 P1 圍堵時限，使董事會掌握每項圍堵決策 |
 | Enhanced monitoring 7 days <br/>加強監控 7 天 | Assumption <br/>假設 | Covers at least one full weekly business cycle after recovery <br/>涵蓋復原後至少一個完整的每週業務循環 |
 | Post-incident review within 10 business days <br/>10 個工作天內完成事後檢討 | Assumption <br/>假設 | Lessons are captured while evidence and recollection are fresh <br/>趁證據與記憶仍清晰時整理經驗 |
-| Recovery within RTOs <br/>於 RTO 內復原 | Assumption <br/>假設 | RTO values come from a business impact analysis outside this plan <br/>RTO 數值取自本計畫範圍外的業務衝擊分析 |
 
 <br/>
 
