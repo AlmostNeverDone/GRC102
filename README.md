@@ -40,8 +40,8 @@ The plan is structured on the ISO/IEC 27035-1:2023 incident management phases an
 * Define severity levels with response times, and state the basis for every time and score<br/>
 定義嚴重度分級與回應時間，並說明每個時間與分數的依據
 
-* Build SOCI Act, APRA CPS 234 and Notifiable Data Breaches deadlines into the response<br/>
-將 SOCI 法、APRA CPS 234 與資料外洩通報 (NDB) 的時限納入應變流程
+* Build SOCI Act, APRA CPS 234, APRA CPS 230 and Notifiable Data Breaches deadlines into the response<br/>
+將 SOCI 法、APRA CPS 234、APRA CPS 230 與資料外洩通報 (NDB) 的時限納入應變流程
 
 * Apply APRA CPS 230 to define critical operations, tolerance levels and material service providers<br/>
 依 APRA CPS 230 定義關鍵營運、容忍度與重大服務提供者
@@ -78,7 +78,7 @@ The plan is structured on the ISO/IEC 27035-1:2023 incident management phases an
 | Severity and Escalation <br/>嚴重度與升級            | P1-P4 Severity Levels, Escalation Matrix <br/>P1-P4 嚴重度分級、升級矩陣 |
 | Roles and Responsibilities <br/>角色與權責           | RACI Matrix <br/>RACI 權責矩陣 |
 | Communications <br/>溝通                             | Communication Matrix, Out-of-Band Channel <br/>溝通矩陣、帶外溝通管道 |
-| Regulatory Notification <br/>主管機關通報            | SOCI Act 2018 (Part 2B), Cyber Security Act 2024 (Part 3), APRA CPS 234, Privacy Act 1988 (NDB Scheme) <br/>2018 年關鍵基礎設施安全法 (第 2B 部)、2024 年網路安全法 (第 3 部)、APRA CPS 234、1988 年隱私法 (NDB 通報機制) |
+| Regulatory Notification <br/>主管機關通報            | SOCI Act 2018 (Part 2B), Cyber Security Act 2024 (Part 3), APRA CPS 234, APRA CPS 230, Privacy Act 1988 (NDB Scheme) <br/>2018 年關鍵基礎設施安全法 (第 2B 部)、2024 年網路安全法 (第 3 部)、APRA CPS 234、APRA CPS 230、1988 年隱私法 (NDB 通報機制) |
 | Operational Resilience <br/>營運韌性                 | CPS 230, CPG 230, Critical Operations, Tolerance Levels, Material Service Providers <br/>CPS 230、CPG 230、關鍵營運、容忍度、重大服務提供者 |
 | Exercise Design <br/>演練設計                        | Tabletop Exercise, Injects, Main and Contingency Branches, Scoring and Debrief <br/>桌上演練、演練事件、主分支與應變分支、評分與檢討 |
 | Incident Reporting <br/>事件報告                     | Incident Report Template, Response Metrics, Timeline Chart <br/>事件報告範本、回應時間指標、時間軸圖 |
