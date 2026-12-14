@@ -46,6 +46,9 @@ The plan is structured on the ISO/IEC 27035-1:2023 incident management phases an
 * Apply APRA CPS 230 to define critical operations, tolerance levels and material service providers<br/>
 依 APRA CPS 230 定義關鍵營運、容忍度與重大服務提供者
 
+* Map plan risks to the Essential Eight and identify where a target maturity level still leaves a gap<br/>
+將計畫風險對應至 Essential Eight，並找出目標成熟度等級下仍存在的缺口
+
 * Assign incident responsibilities with a RACI matrix, including third-party IT providers<br/>
 以 RACI 矩陣分配事件權責，並納入第三方 IT 服務商
 
@@ -80,6 +83,7 @@ The plan is structured on the ISO/IEC 27035-1:2023 incident management phases an
 | Communications <br/>溝通                             | Communication Matrix, Out-of-Band Channel <br/>溝通矩陣、帶外溝通管道 |
 | Regulatory Notification <br/>主管機關通報            | SOCI Act 2018 (Part 2B), Cyber Security Act 2024 (Part 3), APRA CPS 234, APRA CPS 230, Privacy Act 1988 (NDB Scheme) <br/>2018 年關鍵基礎設施安全法 (第 2B 部)、2024 年網路安全法 (第 3 部)、APRA CPS 234、APRA CPS 230、1988 年隱私法 (NDB 通報機制) |
 | Operational Resilience <br/>營運韌性                 | CPS 230, CPG 230, Critical Operations, Tolerance Levels, Material Service Providers <br/>CPS 230、CPG 230、關鍵營運、容忍度、重大服務提供者 |
+| Baseline Controls <br/>基準控制                    | ASD Essential Eight Maturity Model, ASD Essentials <br/>ASD Essential Eight 成熟度模型、ASD Essentials |
 | Exercise Design <br/>演練設計                        | Tabletop Exercise, Injects, Main and Contingency Branches, Scoring and Debrief <br/>桌上演練、演練事件、主分支與應變分支、評分與檢討 |
 | Incident Reporting <br/>事件報告                     | Incident Report Template, Response Metrics, Timeline Chart <br/>事件報告範本、回應時間指標、時間軸圖 |
 | Risk Assessment <br/>風險評估                        | 5×5 Likelihood × Impact, Rating Basis, Residual Risk <br/>5×5 可能性 × 衝擊、評分依據、殘餘風險 |
@@ -108,13 +112,16 @@ ISO/IEC 27035-1:2023、NIST 事件應變指引與網路安全框架
 * OAIC concise statement and alleged timeline for the Medibank breach<br/>
 OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
 
+* ASD Essential Eight maturity model and APRA's letter on common cyber resilience weaknesses<br/>
+ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致業界函
+
 [Tasks]
 
 * Write the Incident Response Plan<br/>
 撰寫事件應變計畫
 
-* Assess Complex Risks to the Plan, with the Basis for Each Rating<br/>
-評估計畫面臨的複雜風險，並說明每項評分的依據
+* Assess Complex Risks to the Plan, with the Basis for Each Rating, and Map Them to the Essential Eight<br/>
+評估計畫面臨的複雜風險，說明每項評分的依據，並對應至 Essential Eight
 
 * Run a What-If Tabletop Exercise with Main and Contingency Branches<br/>
 執行含主分支與應變分支的 what if 桌上演練
@@ -170,6 +177,16 @@ OAIC 就 Medibank 事件提出的起訴摘要與指控時間軸
 <br />
 * Assigned a solution and owner to each risk and explained why each residual score changed or did not; <br/>no risk remains High; extortion stays Medium because it depends on extraction succeeding, <br/>and provider failure stays Medium because Coralbay cannot control whether a provider fails.<br/>
 為每項風險指定解決方案與負責人，並說明殘餘分數變動或不變的原因；已無高風險項目，<br/>勒索維持中風險，因其取決於竊取是否成功；服務商失效維持中風險，因 Coralbay 無法控制服務商是否失效<br/>
+<br />
+<br />
+<b>Task 2-3: Essential Eight Mapping<br/> (Essential Eight 對照)</b><br/>
+<img src="截圖網址" height="80%" width="80%" alt="Essential Eight Mapping"/>
+<br />
+* Mapped the seven risks to the Essential Eight against an assumed target of Maturity Level Two; three strategies are not met <br/>under the scenario settings, and P-03 to P-06 fall outside the model, which covers prevention rather than detection or response.<br/>
+以假設的目標成熟度等級二 (ML2) 將七項風險對應至 Essential Eight；在情境設定下有三項策略未達標，<br/>P-03 至 P-06 則不在模型範圍內，因為模型涵蓋的是預防，而非偵測與應變<br/>
+<br />
+* Found that even at the target level, application control is not required on internal servers until Maturity Level Three, <br/>so the credential-dumping tool at M-3 would still run; owned EDR alerts remain the control that catches it.<br/>
+發現即使達到目標等級，內部伺服器的應用程式控制要到 ML3 才要求，<br/>因此 M-3 的憑證傾印工具仍可執行；有人負責的 EDR 告警仍是攔截它的控制<br/>
 <br />
 <br />
 <b>Task 3-1: Tabletop Exercise, Main Branch<br/> (桌上演練：主分支)</b><br/>
@@ -262,6 +279,10 @@ The CPS 230 assessment found the same weak point as GRC101: all three critical o
 
 CPS 230 評估發現與 GRC101 相同的弱點：三項關鍵營運全部仰賴單一 IT 服務商。資料系統 12 小時的容忍度，只有在備份位於該服務商無法觸及之處時才能達成；因此服務商失效列為中度殘餘風險 (P-07) 並指定負責人，服務商失效分支則排入下一次演練。
 
+Mapping the risks to the Essential Eight showed that a maturity target does not replace scenario testing. At the assumed Maturity Level Two, application control would still not cover the internal server used in the attack, so the plan's detection and response steps remain necessary even with the baseline in place.
+
+將風險對應至 Essential Eight 後發現，成熟度目標無法取代情境測試。在假設的 ML2 下，應用程式控制仍不涵蓋攻擊中使用的內部伺服器，因此即使基準控制到位，計畫中的偵測與應變步驟仍不可或缺。
+
 <br />
 <br />
 
@@ -304,6 +325,9 @@ Incident response and operational resilience answer different questions. Notific
 * [APRA] [Prudential Standard CPS 234 Information Security](https://www.apra.gov.au/standards/cps-234)<br/>
 * [APRA] [Prudential Standard CPS 230 Operational Risk Management](https://www.apra.gov.au/system/files/2026-05/Prudential%20Standard%20-%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf)<br/>
 * [APRA] [Prudential Practice Guide CPG 230 Operational Risk Management](https://www.apra.gov.au/system/files/2026-05/Prudential%20Practice%20Guide%20CPG%20230%20-%20Operational%20Risk%20Management%20-%20clean.pdf)<br/>
+* [APRA] [Additional insights on common cyber resilience weaknesses](https://www.apra.gov.au/additional-insights-on-common-cyber-resilience-weaknesses)<br/>
+* [ASD] [Essential Eight maturity model](https://www.cyber.gov.au/publication/essential-eight-maturity-model)<br/>
+* [ASD] [ASD Essentials: evolving our approach to cyber security resilience](https://www.cyber.gov.au/news/asd-essentials-evolving-our-approach-to-cyber-security-resilience)<br/>
 * [Federal Register of Legislation] [Security of Critical Infrastructure Act 2018](https://www.legislation.gov.au/C2018A00029/latest/text)<br/>
 * [Federal Register of Legislation] [Cyber Security Act 2024](https://www.legislation.gov.au/C2024A00098/latest/text)<br/>
 * [OAIC] [Quick reference guide for responding to data breaches](https://www.oaic.gov.au/privacy/notifiable-data-breaches/quick-reference-guide-for-responding-to-data-breaches)<br/>
