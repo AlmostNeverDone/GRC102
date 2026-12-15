@@ -24,9 +24,9 @@ According to the concise statement filed by the Australian Information Commissio
 
 依據澳洲資訊專員提出的起訴摘要，第三方 IT 人員的憑證遭惡意程式竊取，VPN 未要求多重要素驗證，且資安告警未被適當分級或升級。上述內容為聯邦法院審理中的指控，截至撰寫時法院尚未做出認定。本作品集依據公開資料撰寫，與 Medibank 無任何關係。
 
-The plan is structured on the ISO/IEC 27035-1:2023 incident management phases and tested with a "what if" tabletop exercise: if Coralbay faced the same sequence of attacker actions, could its plan contain the incident before data was extracted at scale? The exercise runs a main branch, where the plan works as designed, and a contingency branch, where containment fails, so that every part of the plan is tested. The plan itself is published as a separate document, [IR-Plan.md](IR-Plan.md); the exercise and its results are recorded in a workbook and an incident report.
+The plan is structured on the ISO/IEC 27035-1:2023 incident management phases and tested with a "what if" tabletop exercise: if Coralbay faced the same sequence of attacker actions, could its plan contain the incident before data was extracted at scale? The exercise runs a main branch, where the plan works as designed, and a contingency branch, where containment fails, so that every part of the plan is tested. The plan itself is published as a separate document, [Task1-1-IR_Plan.md](Task1-1-IR_Plan.md); the exercise and its results are recorded in a workbook and an incident report.
 
-本計畫以 ISO/IEC 27035-1:2023 的事件管理階段為架構，並以 what if 桌上演練進行測試：若 Coralbay 面對相同的攻擊順序，計畫能否在資料遭大規模竊取之前完成圍堵？演練分為兩條分支：主分支依計畫順利運作，應變分支則假設圍堵失敗，讓計畫的每個部分都經過測試。計畫本身另以獨立文件 [IR-Plan.md](IR-Plan.md) 發布；演練過程與結果則記錄於試算表與事件報告。
+本計畫以 ISO/IEC 27035-1:2023 的事件管理階段為架構，並以 what if 桌上演練進行測試：若 Coralbay 面對相同的攻擊順序，計畫能否在資料遭大規模竊取之前完成圍堵？演練分為兩條分支：主分支依計畫順利運作，應變分支則假設圍堵失敗，讓計畫的每個部分都經過測試。計畫本身另以獨立文件 [Task1-1-IR_Plan.md](Task1-1-IR_Plan.md) 發布；演練過程與結果則記錄於試算表與事件報告。
 
 <br/>
 
@@ -140,7 +140,7 @@ ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致
 
 <p align="center">
 <b>Task 1-1: Incident Response Plan<br/> (事件應變計畫)</b><br/>
-<a href="IR-Plan.md">IR-Plan.md</a>
+<a href="Task1-1-IR_Plan.md">Task1-1-IR_Plan.md</a>
 <br />
 * Wrote the plan as a single document in the order the response is carried out: purpose, scope, severity levels, roles, <br/>communications, detection, assessment, containment, eradication, recovery, notification and lessons learned.<br/>
 將計畫寫成單一文件，依應變執行順序排列：目的、範圍、嚴重度分級、角色、溝通、偵測、評估、<br/>圍堵、根除、復原、通報與經驗教訓<br/>
@@ -210,7 +210,7 @@ ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致
 <br />
 <br />
 <b>Task 4: Incident Report<br/> (事件報告)</b><br/>
-<a href="GRC102-Incident-Report.pdf">GRC102-Incident-Report.pdf</a>
+<a href="Task4-Incident_Report.pdf">Task4-Incident_Report.pdf</a>
 <br />
 * Summarised the main branch in a formal incident report with a summary, timeline chart, response metrics, <br/>remediation actions, lessons learned and a sign-off section, marking each entry as an exercise fact, an exercise assumption or unknown.<br/>
 以正式事件報告彙整主分支，內容包括摘要、時間軸圖、回應時間指標、修補行動、經驗教訓與簽核欄，<br/>並將每個欄位標示為演練事實、演練假設或未知<br/>
