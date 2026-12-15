@@ -153,7 +153,7 @@ ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致
 <br />
 <br />
 <b>Task 1-2: Operational Resilience under CPS 230<br/> (CPS 230 營運韌性)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Operational Resilience under CPS 230"/>
+<a href="Task1-1-IR_Plan.md#s17">Task1-1-IR_Plan.md, Section 17</a>
 <br />
 * Defined three critical operations with tolerance levels for maximum disruption, maximum data loss and minimum service, <br/>each labelled as an assumption with its derivation.<br/>
 定義三項關鍵營運，並為最長中斷時間、最大資料損失與最低服務水準設定容忍度，<br/>每項皆標示為假設並附推算方式<br/>
