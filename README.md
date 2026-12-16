@@ -163,7 +163,7 @@ ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致
 <br />
 <br />
 <b>Task 2-1: Complex Risks and Rating Basis<br/> (複雜風險與評分依據)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Complex Risks and Rating Basis"/>
+<img src="https://i.imgur.com/iFdXOba.png" height="80%" width="80%" alt="Complex Risks and Rating Basis"/>
 <br />
 * Identified seven risks that could cause the plan to fail, including a material service provider failure added for CPS 230, <br/>and recorded the basis for every score, separating Coralbay's assumed control status from evidence alleged in the case reference.<br/>
 識別可能導致計畫失效的七項風險，包括因應 CPS 230 新增的重大服務提供者失效，並為每個分數記錄依據，<br/>區分 Coralbay 的假設控制狀態與個案參考中的指控證據<br/>
@@ -173,14 +173,14 @@ ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致
 <br />
 <br />
 <b>Task 2-2: Solutions and Residual Risk<br/> (解決方案與殘餘風險)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Solutions and Residual Risk"/>
+<img src="https://i.imgur.com/9WLHUzY.png" height="80%" width="80%" alt="Solutions and Residual Risk"/>
 <br />
 * Assigned a solution and owner to each risk and explained why each residual score changed or did not; <br/>no risk remains High; extortion stays Medium because it depends on extraction succeeding, <br/>and provider failure stays Medium because Coralbay cannot control whether a provider fails.<br/>
 為每項風險指定解決方案與負責人，並說明殘餘分數變動或不變的原因；已無高風險項目，<br/>勒索維持中風險，因其取決於竊取是否成功；服務商失效維持中風險，因 Coralbay 無法控制服務商是否失效<br/>
 <br />
 <br />
 <b>Task 2-3: Essential Eight Mapping<br/> (Essential Eight 對照)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Essential Eight Mapping"/>
+<img src="https://i.imgur.com/1aCMD4P.png" height="80%" width="80%" alt="Essential Eight Mapping"/>
 <br />
 * Mapped the seven risks to the Essential Eight against an assumed target of Maturity Level Two; three strategies are not met <br/>under the scenario settings, and P-03 to P-06 fall outside the model, which covers prevention rather than detection or response.<br/>
 以假設的目標成熟度等級二 (ML2) 將七項風險對應至 Essential Eight；在情境設定下有三項策略未達標，<br/>P-03 至 P-06 則不在模型範圍內，因為模型涵蓋的是預防，而非偵測與應變<br/>
@@ -190,7 +190,7 @@ ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致
 <br />
 <br />
 <b>Task 3-1: Tabletop Exercise, Main Branch<br/> (桌上演練：主分支)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Tabletop Exercise Main Branch"/>
+<img src="https://i.imgur.com/C6RvOSw.png" height="80%" width="80%" alt="Tabletop Exercise Main Branch"/>
 <br />
 * Turned the alleged attack sequence into six injects for Coralbay, timed from T0, the first VPN logon, <br/>and recorded how each inject is identified, responded to and communicated under the plan.<br/>
 將被指控的攻擊順序轉化為 Coralbay 的六個演練事件，以 T0 (首次登入 VPN) 為時間基準，<br/>並記錄每個演練事件在計畫下如何識別、回應與溝通<br/>
@@ -200,7 +200,7 @@ ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致
 <br />
 <br />
 <b>Task 3-2: Tabletop Exercise, Contingency Branch<br/> (桌上演練：應變分支)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Tabletop Exercise Contingency Branch"/>
+<img src="https://i.imgur.com/KKdhAMF.png" height="80%" width="80%" alt="Tabletop Exercise Contingency Branch"/>
 <br />
 * Assumed the T+1 alerts were missed, as alleged in the case reference, to test the notification, <br/>extortion and member support steps that the main branch never reached.<br/>
 假設 T+1 的告警遭遺漏 (與個案參考的指控相同)，以測試主分支未觸及的通報、勒索應變與會員支援步驟<br/>
@@ -226,14 +226,14 @@ ASD Essential Eight 成熟度模型與 APRA 關於常見網路韌性弱點的致
 <br />
 <br />
 <b>Task 5-1: Exercise Scoring<br/> (演練評分)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Exercise Scoring"/>
+<img src="https://i.imgur.com/EjIWyex.png" height="80%" width="80%" alt="Exercise Scoring"/>
 <br />
 * Scored both branches from 0 to 2 on five dimensions, with the basis for each score; <br/>the main branch scored 9 of 10 and the contingency branch 7 of 10.<br/>
 以五個面向為兩條分支各給 0 至 2 分，並附評分依據；<br/>主分支得 9 分 (滿分 10)，應變分支得 7 分<br/>
 <br />
 <br />
 <b>Task 5-2: Exercise Debrief<br/> (演練檢討)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Exercise Debrief"/>
+<img src="https://i.imgur.com/wFjirDK.png" height="80%" width="80%" alt="Exercise Debrief"/>
 <br />
 * Answered four debrief questions: which assumption failed first, what evidence changed the decision, <br/>what the team could not observe and which single action most reduces recurrence.<br/>
 回答四個檢討問題：最先失效的假設、改變決策的證據、團隊無法觀察到的部分，<br/>以及最能防止再次發生的單一行動<br/>
